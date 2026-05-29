@@ -1,0 +1,1025 @@
+--------- beginning of crash
+04-03 20:31:53.175  1364  1364 F linker  : CANNOT LINK EXECUTABLE "/system_ext/xbin/miuibooster": library "vendor.mediatek.hardware.power@2.1.so" not found: needed by main executable
+04-03 20:31:53.243  1403  1403 I libpq_sec: mtk-brm-commit-id:fd9ad5950acb984527c084c3dfe031d0fa7d8f99
+04-03 20:31:53.243  1403  1403 I libpq_sec: mtk-brm-change-id:I38f4985afa0be3b5063883d0b4c013efa63a3de9
+04-03 20:31:53.243  1403  1403 I libpq_sec: mtk-brm-merge-id:none
+04-03 20:31:53.269  1400  1400 I libpq_sec: mtk-brm-commit-id:fd9ad5950acb984527c084c3dfe031d0fa7d8f99
+04-03 20:31:53.269  1400  1400 I libpq_sec: mtk-brm-change-id:I38f4985afa0be3b5063883d0b4c013efa63a3de9
+04-03 20:31:53.269  1400  1400 I libpq_sec: mtk-brm-merge-id:none
+04-03 20:31:54.268   956   956 I meow_lib: mtk-brm-commit-id:4fa79ee294c017e4ee5f59f7b8ca35b9b55ce735
+04-03 20:31:54.268   956   956 I meow_lib: mtk-brm-change-id:I362fbe5790b1ae283fce7eaa3602ffaf7662164f
+04-03 20:31:54.268   956   956 I meow_lib: mtk-brm-merge-id:none
+04-03 20:31:55.021  1388  1388 I InlineCompGyro_algo: mtk-brm-commit-id:1179dd70f7d533778c8fcf1014fae61349b83807
+04-03 20:31:55.021  1388  1388 I InlineCompGyro_algo: mtk-brm-change-id:I4260c971d731b542818aac96725266c809617407
+04-03 20:31:55.021  1388  1388 I InlineCompGyro_algo: mtk-brm-merge-id:none
+04-03 20:31:55.021  1388  1388 I caics_algo: mtk-brm-commit-id:13b5f2a1ebbecb82e3898dd41922f70f199e50ff
+04-03 20:31:55.021  1388  1388 I caics_algo: mtk-brm-change-id:I4260c971d731b542818aac96725266c809617407
+04-03 20:31:55.021  1388  1388 I caics_algo: mtk-brm-merge-id:none
+04-03 20:31:55.021  1388  1388 I vaics_algo: mtk-brm-commit-id:13b5f2a1ebbecb82e3898dd41922f70f199e50ff
+04-03 20:31:55.021  1388  1388 I vaics_algo: mtk-brm-change-id:I4260c971d731b542818aac96725266c809617407
+04-03 20:31:55.021  1388  1388 I vaics_algo: mtk-brm-merge-id:none
+04-03 20:31:55.023  1388  1388 I mcnr_algo: mtk-brm-commit-id:dd4929e6a71bd0be06b2d18234833692e8dec44f
+04-03 20:31:55.023  1388  1388 I mcnr_algo: mtk-brm-change-id:I4260c971d731b542818aac96725266c809617407
+04-03 20:31:55.023  1388  1388 I mcnr_algo: mtk-brm-merge-id:none
+04-03 20:31:55.059  1388  1388 I libpq_sec: mtk-brm-commit-id:fd9ad5950acb984527c084c3dfe031d0fa7d8f99
+04-03 20:31:55.059  1388  1388 I libpq_sec: mtk-brm-change-id:I38f4985afa0be3b5063883d0b4c013efa63a3de9
+04-03 20:31:55.059  1388  1388 I libpq_sec: mtk-brm-merge-id:none
+04-03 20:31:58.244  1635  1942 I meow_lib: mtk-brm-commit-id:4fa79ee294c017e4ee5f59f7b8ca35b9b55ce735
+04-03 20:31:58.244  1635  1942 I meow_lib: mtk-brm-change-id:I362fbe5790b1ae283fce7eaa3602ffaf7662164f
+04-03 20:31:58.244  1635  1942 I meow_lib: mtk-brm-merge-id:none
+04-03 20:31:58.600  1762  2172 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 2172 (DisplayStreamer), pid 1762 (main)
+04-03 20:31:58.716  2212  2212 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+04-03 20:31:58.716  2212  2212 F DEBUG   : Build fingerprint: 'POCO/duchamp_global/duchamp:14/UP1A.230905.011/V816.0.17.0.UNLMIXM:user/release-keys'
+04-03 20:31:58.716  2212  2212 F DEBUG   : Revision: '0'
+04-03 20:31:58.716  2212  2212 F DEBUG   : ABI: 'arm64'
+04-03 20:31:58.716  2212  2212 F DEBUG   : Timestamp: 2026-04-03 20:31:58.637861000+0200
+04-03 20:31:58.716  2212  2212 F DEBUG   : Process uptime: 5s
+04-03 20:31:58.716  2212  2212 F DEBUG   : Cmdline: app_process /data/local/tmp/.studio com.android.tools.screensharing.Main --socket=screen-sharing-agent-33422 --flags=16
+04-03 20:31:58.716  2212  2212 F DEBUG   : pid: 1762, tid: 2172, name: DisplayStreamer  >>> app_process <<<
+04-03 20:31:58.716  2212  2212 F DEBUG   : uid: 2000
+04-03 20:31:58.716  2212  2212 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+04-03 20:31:58.716  2212  2212 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+04-03 20:31:58.716  2212  2212 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+04-03 20:31:58.716  2212  2212 F DEBUG   : Abort message: 'JNI DETECTED ERROR IN APPLICATION: java_object == null
+04-03 20:31:58.716  2212  2212 F DEBUG   :     in call to GetObjectClass'
+04-03 20:31:58.716  2212  2212 F DEBUG   :     x0  0000000000000000  x1  000000000000087c  x2  0000000000000006  x3  0000007acd6d7590
+04-03 20:31:58.716  2212  2212 F DEBUG   :     x4  5151441f43445342  x5  5151441f43445342  x6  5151441f43445342  x7  7f7f7f7f7f7f7f7f
+04-03 20:31:58.716  2212  2212 F DEBUG   :     x8  00000000000000f0  x9  0000007bb5c65de8  x10 0000000000000001  x11 0000007bb5ce1bf0
+04-03 20:31:58.716  2212  2212 F DEBUG   :     x12 0000007acd6d62d0  x13 0000000000000075  x14 0000007acd6d6380  x15 000000000fc770a8
+04-03 20:31:58.716  2212  2212 F DEBUG   :     x16 0000007bb5d509f8  x17 0000007bb5d2a500  x18 0000007acce2a000  x19 00000000000006e2
+04-03 20:31:58.716  2212  2212 F DEBUG   :     x20 000000000000087c  x21 00000000ffffffff  x22 0000000000000002  x23 0000000000000058
+04-03 20:31:58.716  2212  2212 F DEBUG   :     x24 0000007b10685000  x25 0000007acd6d8000  x26 0000007acd6d7790  x27 0000007ba9fce4d0
+04-03 20:31:58.716  2212  2212 F DEBUG   :     x28 0000007ba9fce510  x29 0000007acd6d7610
+04-03 20:31:58.716  2212  2212 F DEBUG   :     lr  0000007bb5cd2238  sp  0000007acd6d7570  pc  0000007bb5cd2264  pst 0000000000001000
+04-03 20:31:58.716  2212  2212 F DEBUG   : 10 total frames
+04-03 20:31:58.716  2212  2212 F DEBUG   : backtrace:
+04-03 20:31:58.716  2212  2212 F DEBUG   :   NOTE: Function names and BuildId information is missing for some frames due
+04-03 20:31:58.716  2212  2212 F DEBUG   :   NOTE: to unreadable libraries. For unwinds of apps, only shared libraries
+04-03 20:31:58.716  2212  2212 F DEBUG   :   NOTE: found under the lib/ directory are readable.
+04-03 20:31:58.716  2212  2212 F DEBUG   :   NOTE: On this device, run setenforce 0 to make the libraries readable.
+04-03 20:31:58.716  2212  2212 F DEBUG   :   NOTE: Unreadable libraries:
+04-03 20:31:58.716  2212  2212 F DEBUG   :   NOTE:   /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 20:31:58.716  2212  2212 F DEBUG   :       #00 pc 0000000000094264  /apex/com.android.runtime/lib64/bionic/libc.so (abort+164) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 20:31:58.716  2212  2212 F DEBUG   :       #01 pc 00000000008fdfc0  /apex/com.android.art/lib64/libart.so (art::Runtime::Abort(char const*)+1004) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 20:31:58.716  2212  2212 F DEBUG   :       #02 pc 000000000001654c  /apex/com.android.art/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_0::__invoke(char const*)+80) (BuildId: 4d7605789d21176764345a0353194396)
+04-03 20:31:58.716  2212  2212 F DEBUG   :       #03 pc 0000000000015a4c  /apex/com.android.art/lib64/libbase.so (android::base::LogMessage::~LogMessage()+548) (BuildId: 4d7605789d21176764345a0353194396)
+04-03 20:31:58.716  2212  2212 F DEBUG   :       #04 pc 000000000030028c  /apex/com.android.art/lib64/libart.so (art::JavaVMExt::JniAbort(char const*, char const*)+1568) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 20:31:58.716  2212  2212 F DEBUG   :       #05 pc 000000000064af48  /apex/com.android.art/lib64/libart.so (art::JNI<false>::GetObjectClass(_JNIEnv*, _jobject*)+712) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 20:31:58.716  2212  2212 F DEBUG   :       #06 pc 00000000000e1b00  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 20:31:58.716  2212  2212 F DEBUG   :       #07 pc 00000000000e0b74  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 20:31:58.716  2212  2212 F DEBUG   :       #08 pc 0000000000101d5c  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+204) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 20:31:58.716  2212  2212 F DEBUG   :       #09 pc 0000000000095bc0  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+64) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: *** FATAL EXCEPTION IN SYSTEM PROCESS: android.display
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'void miui.security.SecurityManagerInternal.onDisplayDeviceEvent(java.lang.String, java.lang.String, android.os.IBinder, int)' on a null object reference
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: 	at com.android.server.display.DisplayManagerServiceImpl.updateDeviceDisplayChanged(DisplayManagerServiceImpl.java:135)
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: 	at com.android.server.display.DisplayDeviceRepository.onDisplayDeviceEvent(DisplayDeviceRepository.java:112)
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: 	at com.android.server.display.DisplayAdapter.lambda$sendDisplayDeviceEventLocked$0(DisplayAdapter.java:125)
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: 	at com.android.server.display.DisplayAdapter.$r8$lambda$gm45_jC2LhoVo8UVaUhDk7CBBT8(Unknown Source:0)
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: 	at com.android.server.display.DisplayAdapter$$ExternalSyntheticLambda1.run(Unknown Source:6)
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:958)
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:222)
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:314)
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+04-03 20:31:58.757  1777  1969 E AndroidRuntime: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+04-03 20:32:03.933  2662  2662 E AndroidRuntime: FATAL EXCEPTION: main
+04-03 20:32:03.933  2662  2662 E AndroidRuntime: Process: com.android.phone, PID: 2662
+04-03 20:32:03.933  2662  2662 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+04-03 20:32:03.956  2606  3393 E AndroidRuntime: FATAL EXCEPTION: HeadsetService.StateMachines
+04-03 20:32:03.956  2606  3393 E AndroidRuntime: Process: com.android.bluetooth, PID: 2606
+04-03 20:32:03.956  2606  3393 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+04-03 20:32:03.997  2965  3100 E AndroidRuntime: FATAL EXCEPTION: launcher-loader
+04-03 20:32:03.997  2965  3100 E AndroidRuntime: Process: com.mi.android.globallauncher, PID: 2965
+04-03 20:32:03.997  2965  3100 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+04-03 20:32:03.998  2679  2679 E AndroidRuntime: FATAL EXCEPTION: main
+04-03 20:32:03.998  2679  2679 E AndroidRuntime: Process: com.android.systemui, PID: 2679
+04-03 20:32:03.998  2679  2679 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+04-03 20:32:04.665  3623  3623 I meow_lib: mtk-brm-commit-id:4fa79ee294c017e4ee5f59f7b8ca35b9b55ce735
+04-03 20:32:04.665  3623  3623 I meow_lib: mtk-brm-change-id:I362fbe5790b1ae283fce7eaa3602ffaf7662164f
+04-03 20:32:04.665  3623  3623 I meow_lib: mtk-brm-merge-id:none
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: FATAL EXCEPTION: SysUiBg
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: Process: com.android.systemui, PID: 4444
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: java.lang.RuntimeException: Error receiving broadcast Intent { act=android.bluetooth.device.action.UUID flg=0x10 (has extras) } in com.android.settingslib.bluetooth.BluetoothEventManager$BluetoothBroadcastReceiver@92d042c
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1878)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$gDuJqgxY6Zb-ifyeubKeivTLAwk(Unknown Source:0)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(Unknown Source:2)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:958)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:222)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:314)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'void android.os.Handler.removeCallbacks(java.lang.Runnable)' on a null object reference
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at com.android.systemui.statusbar.policy.BluetoothControllerImpl.onDeviceAttributesChanged(go/retraceme 06cccaa9d00956b4ad3d0309b05850d6133c7756f896675a93e3c2307696cb31:21)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at com.android.settingslib.bluetooth.CachedBluetoothDevice.dispatchAttributesChanged(go/retraceme 06cccaa9d00956b4ad3d0309b05850d6133c7756f896675a93e3c2307696cb31:19)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at com.android.settingslib.bluetooth.BluetoothEventManager$DeviceFoundHandler.onReceive(go/retraceme 06cccaa9d00956b4ad3d0309b05850d6133c7756f896675a93e3c2307696cb31:1395)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at com.android.settingslib.bluetooth.BluetoothEventManager$BluetoothBroadcastReceiver.onReceive(go/retraceme 06cccaa9d00956b4ad3d0309b05850d6133c7756f896675a93e3c2307696cb31:32)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1868)
+04-03 20:32:10.950  4444  4826 E AndroidRuntime: 	... 7 more
+04-03 20:32:15.200  5742  5742 I thermal_core: mtk-brm-commit-id:17a3adce1af8ac0d6778cf87b1e8415688288d53
+04-03 20:32:15.200  5742  5742 I thermal_core: mtk-brm-change-id:Ia9f9c9c12f5a1f781aa1317947a1d2848e98a296
+04-03 20:32:15.200  5742  5742 I thermal_core: mtk-brm-merge-id:none
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: FATAL EXCEPTION: pool-2-thread-6
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: Process: com.miui.daemon, PID: 6502
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: java.lang.IllegalStateException: You are adding too many system settings. You should stop using system settings for app specific data package: com.miui.daemon
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3065)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:3041)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:3024)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:190)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:142)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at android.content.ContentProviderProxy.call(ContentProviderNative.java:786)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at android.provider.Settings$NameValueCache.putStringForUser(Settings.java:3178)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at android.provider.Settings$System.putStringForUser(Settings.java:3986)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at android.provider.Settings$System.putStringForUser(Settings.java:3966)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at android.provider.Settings$System.putStringForUser(Settings.java:3960)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at android.provider.Settings$System.putString(Settings.java:3933)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at android.provider.MiuiSettings$System.putString(MiuiSettings.java:2199)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at com.miui.daemon.mqsas.utils.ExtraOperationUtils.updateSettingsLocked(ExtraOperationUtils.java:55)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at com.miui.daemon.mqsas.utils.ExtraOperationUtils.addPackageNames(ExtraOperationUtils.java:35)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at com.miui.daemon.mqsas.policy.MQSRuleManager$MyCloudListener.onCloudDataChanged(MQSRuleManager.java:238)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at com.miui.daemon.mqsas.policy.CloudControlRuleManager$2.run(CloudControlRuleManager.java:76)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1154)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:652)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1564)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at com.android.providers.settings.SettingsState.checkNewMemoryUsagePerPackageLocked(SettingsState.java:761)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at com.android.providers.settings.SettingsState.insertSettingLocked(SettingsState.java:454)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at com.android.providers.settings.SettingsProvider$SettingsRegistry.insertSettingLocked(SettingsProvider.java:3238)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at com.android.providers.settings.SettingsProvider$SettingsRegistry.insertSettingLocked(SettingsProvider.java:3217)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 	at com.android.providers.settings.SettingsProvider.mutateSystemSetting(SettingsProvider.java:1998)
+04-03 20:41:00.872  6502  7032 E AndroidRuntime: 
+04-03 20:41:10.319  4368  4368 I SmartRatSwitch: mtk-brm-commit-id:5d7a45d0f6d235943a2dfbf29a8407cdad423653
+04-03 20:41:10.319  4368  4368 I SmartRatSwitch: mtk-brm-change-id:I4f074736a1f89b480a5cf031476b2f7481ea0499
+04-03 20:41:10.319  4368  4368 I SmartRatSwitch: mtk-brm-merge-id:none
+04-03 20:41:50.011  3625 18793 I meow_lib: mtk-brm-commit-id:4fa79ee294c017e4ee5f59f7b8ca35b9b55ce735
+04-03 20:41:50.011  3625 18793 I meow_lib: mtk-brm-change-id:I362fbe5790b1ae283fce7eaa3602ffaf7662164f
+04-03 20:41:50.011  3625 18793 I meow_lib: mtk-brm-merge-id:none
+04-03 22:08:35.205  1404 15215 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+04-03 22:08:35.206  1404 15215 F DEBUG   : Build fingerprint: 'POCO/duchamp_global/duchamp:14/UP1A.230905.011/V816.0.17.0.UNLMIXM:user/release-keys'
+04-03 22:08:35.206  1404 15215 F DEBUG   : Revision: '0'
+04-03 22:08:35.206  1404 15215 F DEBUG   : ABI: 'arm64'
+04-03 22:08:35.206  1404 15215 F DEBUG   : Timestamp: 2026-04-03 22:08:34.695002500+0200
+04-03 22:08:35.206  1404 15215 F DEBUG   : Process uptime: 5803s
+04-03 22:08:35.206  1404 15215 F DEBUG   : Cmdline: media.swcodec oid.media.swcodec/bin/mediaswcodec
+04-03 22:08:35.206  1404 15215 F DEBUG   : pid: 1404, tid: 15215, name: oid.vp8.encoder  >>> media.swcodec <<<
+04-03 22:08:35.206  1404 15215 F DEBUG   : uid: 1046
+04-03 22:08:35.206  1404 15215 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+04-03 22:08:35.206  1404 15215 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+04-03 22:08:35.206  1404 15215 F DEBUG   : signal 0 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+04-03 22:08:35.206  1404 15215 F DEBUG   : Abort message: 'ubsan: add-overflow by 0x000000738bc70f6c'
+04-03 22:08:35.206  1404 15215 F DEBUG   :     x0  0000000000000000  x1  0000000000003b6f  x2  0000000000000006  x3  00000073850e6f20
+04-03 22:08:35.206  1404 15215 F DEBUG   :     x4  362f2f2f2f2f2f77  x5  362f2f2f2f2f2f77  x6  362f2f2f2f2f2f77  x7  7f7f7f7f7f7f7f7f
+04-03 22:08:35.206  1404 15215 F DEBUG   :     x8  00000000000000f0  x9  0000007433a5dde8  x10 0000000000000001  x11 0000007433ad9bf0
+04-03 22:08:35.206  1404 15215 F DEBUG   :     x12 000000738bc02000  x13 00000073850e6fdb  x14 b40000737df35918  x15 000000000020388a
+04-03 22:08:35.206  1404 15215 F DEBUG   :     x16 0000007433b489f8  x17 0000007433b22500  x18 000000737f88e000  x19 000000000000057c
+04-03 22:08:35.206  1404 15215 F DEBUG   :     x20 0000000000003b6f  x21 00000000ffffffff  x22 b40000737df37734  x23 b40000737df405c0
+04-03 22:08:35.206  1404 15215 F DEBUG   :     x24 b40000737df3801c  x25 0000000000000004  x26 b40000737df1c420  x27 b40000737df371d0
+04-03 22:08:35.206  1404 15215 F DEBUG   :     x28 b40000737df3f0c4  x29 00000073850e6fa0
+04-03 22:08:35.206  1404 15215 F DEBUG   :     lr  0000007433aca238  sp  00000073850e6f00  pc  0000007433aca264  pst 0000000000001000
+04-03 22:08:35.206  1404 15215 F DEBUG   : 16 total frames
+04-03 22:08:35.206  1404 15215 F DEBUG   : backtrace:
+04-03 22:08:35.206  1404 15215 F DEBUG   :       #00 pc 0000000000094264  /apex/com.android.runtime/lib64/bionic/libc.so (abort+164) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 22:08:35.206  1404 15215 F DEBUG   :       #01 pc 000000000003c630  /apex/com.android.media.swcodec/lib64/libvpx.so (abort_with_message(char const*, unsigned long)+660) (BuildId: d682096136de837802036336c4d1b869)
+04-03 22:08:35.206  1404 15215 F DEBUG   :       #02 pc 000000000003c664  /apex/com.android.media.swcodec/lib64/libvpx.so (__ubsan_handle_add_overflow_minimal_abort+48) (BuildId: d682096136de837802036336c4d1b869)
+04-03 22:08:35.206  1404 15215 F DEBUG   :       #03 pc 000000000006ff68  /apex/com.android.media.swcodec/lib64/libvpx.so (vp8_get_compressed_data+7480) (BuildId: d682096136de837802036336c4d1b869)
+04-03 22:08:35.207  1404 15215 F DEBUG   :       #04 pc 0000000000083afc  /apex/com.android.media.swcodec/lib64/libvpx.so (vp8e_encode+1524) (BuildId: d682096136de837802036336c4d1b869)
+04-03 22:08:35.207  1404 15215 F DEBUG   :       #05 pc 0000000000138724  /apex/com.android.media.swcodec/lib64/libvpx.so (vpx_codec_encode+188) (BuildId: d682096136de837802036336c4d1b869)
+04-03 22:08:35.207  1404 15215 F DEBUG   :       #06 pc 000000000001eb04  /apex/com.android.media.swcodec/lib64/libcodec2_soft_vp8enc.so (android::C2SoftVpxEnc::process(std::__1::unique_ptr<C2Work, std::__1::default_delete<C2Work> > const&, std::__1::shared_ptr<C2BlockPool> const&)+3200) (BuildId: c1508492446fa159f1d94bc40ee4651e)
+04-03 22:08:35.207  1404 15215 F DEBUG   :       #07 pc 0000000000031ba8  /apex/com.android.media.swcodec/lib64/libcodec2_soft_common.so (android::SimpleC2Component::processQueue()+1876) (BuildId: e289b12c1b137c480022a3841f90b787)
+04-03 22:08:35.207  1404 15215 F DEBUG   :       #08 pc 00000000000311dc  /apex/com.android.media.swcodec/lib64/libcodec2_soft_common.so (android::SimpleC2Component::WorkHandler::onMessageReceived(android::sp<android::AMessage> const&)+708) (BuildId: e289b12c1b137c480022a3841f90b787)
+04-03 22:08:35.207  1404 15215 F DEBUG   :       #09 pc 000000000001c7b4  /apex/com.android.media.swcodec/lib64/libstagefright_foundation.so (android::AHandler::deliverMessage(android::sp<android::AMessage> const&)+184) (BuildId: 9ff441e98ac4467824eb31eb99ffcb6d)
+04-03 22:08:35.207  1404 15215 F DEBUG   :       #10 pc 00000000000237cc  /apex/com.android.media.swcodec/lib64/libstagefright_foundation.so (android::AMessage::deliver()+172) (BuildId: 9ff441e98ac4467824eb31eb99ffcb6d)
+04-03 22:08:35.207  1404 15215 F DEBUG   :       #11 pc 000000000001dd6c  /apex/com.android.media.swcodec/lib64/libstagefright_foundation.so (android::ALooper::loop()+716) (BuildId: 9ff441e98ac4467824eb31eb99ffcb6d)
+04-03 22:08:35.207  1404 15215 F DEBUG   :       #12 pc 0000000000019930  /apex/com.android.media.swcodec/lib64/libutils.so (android::Thread::_threadLoop(void*)+636) (BuildId: 1e369f278f39af3b8ada8ac908263300)
+04-03 22:08:35.207  1404 15215 F DEBUG   :       #13 pc 000000000001b69c  /apex/com.android.media.swcodec/lib64/libutils.so (libutil_thread_trampoline(void*) (.__uniq.226528677032898775202282855395389835431)+20) (BuildId: 1e369f278f39af3b8ada8ac908263300)
+04-03 22:08:35.207  1404 15215 F DEBUG   :       #14 pc 0000000000101d5c  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+204) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 22:08:35.207  1404 15215 F DEBUG   :       #15 pc 0000000000095bc0  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+64) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 22:56:34.658 18671 18671 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 18671 (main), pid 18671 (main)
+04-03 22:56:35.100  2785  2785 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+04-03 22:56:35.100  2785  2785 F DEBUG   : Build fingerprint: 'POCO/duchamp_global/duchamp:14/UP1A.230905.011/V816.0.17.0.UNLMIXM:user/release-keys'
+04-03 22:56:35.100  2785  2785 F DEBUG   : Revision: '0'
+04-03 22:56:35.100  2785  2785 F DEBUG   : ABI: 'arm64'
+04-03 22:56:35.100  2785  2785 F DEBUG   : Timestamp: 2026-04-03 22:56:34.793674748+0200
+04-03 22:56:35.100  2785  2785 F DEBUG   : Process uptime: 1466s
+04-03 22:56:35.100  2785  2785 F DEBUG   : Cmdline: app_process /data/local/tmp/.studio com.android.tools.screensharing.Main --socket=screen-sharing-agent-27680 --flags=16
+04-03 22:56:35.100  2785  2785 F DEBUG   : pid: 18671, tid: 18671, name: main  >>> app_process <<<
+04-03 22:56:35.100  2785  2785 F DEBUG   : uid: 2000
+04-03 22:56:35.100  2785  2785 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+04-03 22:56:35.100  2785  2785 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+04-03 22:56:35.100  2785  2785 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+04-03 22:56:35.100  2785  2785 F DEBUG   : Abort message: 'JNI DETECTED ERROR IN APPLICATION: mid == null
+04-03 22:56:35.100  2785  2785 F DEBUG   :     in call to CallVoidMethodV
+04-03 22:56:35.100  2785  2785 F DEBUG   :     from void com.android.tools.screensharing.Main.nativeMain(java.lang.String[])'
+04-03 22:56:35.100  2785  2785 F DEBUG   :     x0  0000000000000000  x1  00000000000048ef  x2  0000000000000006  x3  0000007ff7886790
+04-03 22:56:35.100  2785  2785 F DEBUG   :     x4  5151441f43445342  x5  5151441f43445342  x6  5151441f43445342  x7  7f7f7f7f7f7f7f7f
+04-03 22:56:35.100  2785  2785 F DEBUG   :     x8  00000000000000f0  x9  000000741c0e3de8  x10 0000000000000001  x11 000000741c15fbf0
+04-03 22:56:35.100  2785  2785 F DEBUG   :     x12 0000007ff78854d0  x13 00000000000000d0  x14 0000007ff7885580  x15 0000001a52832e40
+04-03 22:56:35.100  2785  2785 F DEBUG   :     x16 000000741c1ce9f8  x17 000000741c1a8500  x18 000000743d5be000  x19 00000000000048ef
+04-03 22:56:35.100  2785  2785 F DEBUG   :     x20 00000000000048ef  x21 00000000ffffffff  x22 0000000000000000  x23 00000000000000a0
+04-03 22:56:35.100  2785  2785 F DEBUG   :     x24 000000738a184000  x25 000000743c61a000  x26 0000007ff7886990  x27 000000742ffc14d0
+04-03 22:56:35.100  2785  2785 F DEBUG   :     x28 000000742ffc1510  x29 0000007ff7886810
+04-03 22:56:35.100  2785  2785 F DEBUG   :     lr  000000741c150238  sp  0000007ff7886770  pc  000000741c150264  pst 0000000000001000
+04-03 22:56:35.100  2785  2785 F DEBUG   : 28 total frames
+04-03 22:56:35.100  2785  2785 F DEBUG   : backtrace:
+04-03 22:56:35.100  2785  2785 F DEBUG   :   NOTE: Function names and BuildId information is missing for some frames due
+04-03 22:56:35.100  2785  2785 F DEBUG   :   NOTE: to unreadable libraries. For unwinds of apps, only shared libraries
+04-03 22:56:35.100  2785  2785 F DEBUG   :   NOTE: found under the lib/ directory are readable.
+04-03 22:56:35.100  2785  2785 F DEBUG   :   NOTE: On this device, run setenforce 0 to make the libraries readable.
+04-03 22:56:35.100  2785  2785 F DEBUG   :   NOTE: Unreadable libraries:
+04-03 22:56:35.100  2785  2785 F DEBUG   :   NOTE:   /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #00 pc 0000000000094264  /apex/com.android.runtime/lib64/bionic/libc.so (abort+164) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #01 pc 00000000008fdfc0  /apex/com.android.art/lib64/libart.so (art::Runtime::Abort(char const*)+1004) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #02 pc 000000000001654c  /apex/com.android.art/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_0::__invoke(char const*)+80) (BuildId: 4d7605789d21176764345a0353194396)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #03 pc 0000000000015a4c  /apex/com.android.art/lib64/libbase.so (android::base::LogMessage::~LogMessage()+548) (BuildId: 4d7605789d21176764345a0353194396)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #04 pc 000000000030028c  /apex/com.android.art/lib64/libart.so (art::JavaVMExt::JniAbort(char const*, char const*)+1568) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #05 pc 00000000000e1cf8  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #06 pc 00000000000df0f4  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #07 pc 00000000000dd8ac  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #08 pc 00000000000e3b70  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #09 pc 00000000002c2100  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #10 pc 0000000000668468  /apex/com.android.art/lib64/libart.so (nterp_helper+152) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #11 pc 0000000000001a96  <anonymous:743c4cf000> (com.android.tools.screensharing.Main.main+70)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #12 pc 00000000002ab060  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #13 pc 00000000002a9d4c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+876) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #14 pc 000000000062d8cc  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+164) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #15 pc 00000000000e0ca8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #16 pc 00000000000e9800  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::callMain(android::String8 const&, _jclass*, android::Vector<android::String8> const&)+336) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #17 pc 0000000000002984  /system/bin/app_process64 (android::AppRuntime::onStarted()+68) (BuildId: 53ba560d35ce3f4b5c43b769be96b137)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #18 pc 0000000000f66ce8  /data/misc/apexdata/com.android.art/dalvik-cache/arm64/boot.oat (art_jni_trampoline+104)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #19 pc 0000000000668468  /apex/com.android.art/lib64/libart.so (nterp_helper+152) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #20 pc 000000000052e264  /system/framework/framework.jar (com.android.internal.os.RuntimeInit.main+48)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #21 pc 00000000002ab060  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #22 pc 00000000002a9d4c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+876) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #23 pc 000000000062d8cc  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+164) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #24 pc 00000000000e0ca8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #25 pc 00000000000ed454  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::start(char const*, android::Vector<android::String8> const&, bool)+1028) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #26 pc 000000000000258c  /system/bin/app_process64 (main+1324) (BuildId: 53ba560d35ce3f4b5c43b769be96b137)
+04-03 22:56:35.100  2785  2785 F DEBUG   :       #27 pc 000000000008c798  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+104) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 22:57:47.240  2837  2837 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 2837 (main), pid 2837 (main)
+04-03 22:57:47.920  3417  3417 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+04-03 22:57:47.920  3417  3417 F DEBUG   : Build fingerprint: 'POCO/duchamp_global/duchamp:14/UP1A.230905.011/V816.0.17.0.UNLMIXM:user/release-keys'
+04-03 22:57:47.920  3417  3417 F DEBUG   : Revision: '0'
+04-03 22:57:47.920  3417  3417 F DEBUG   : ABI: 'arm64'
+04-03 22:57:47.920  3417  3417 F DEBUG   : Timestamp: 2026-04-03 22:57:47.297413214+0200
+04-03 22:57:47.920  3417  3417 F DEBUG   : Process uptime: 67s
+04-03 22:57:47.920  3417  3417 F DEBUG   : Cmdline: app_process /data/local/tmp/.studio com.android.tools.screensharing.Main --socket=screen-sharing-agent-8610 --max_size=480,810 --flags=17
+04-03 22:57:47.921  3417  3417 F DEBUG   : pid: 2837, tid: 2837, name: main  >>> app_process <<<
+04-03 22:57:47.921  3417  3417 F DEBUG   : uid: 2000
+04-03 22:57:47.921  3417  3417 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+04-03 22:57:47.921  3417  3417 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+04-03 22:57:47.921  3417  3417 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+04-03 22:57:47.921  3417  3417 F DEBUG   : Abort message: 'JNI DETECTED ERROR IN APPLICATION: mid == null
+04-03 22:57:47.921  3417  3417 F DEBUG   :     in call to CallVoidMethodV
+04-03 22:57:47.921  3417  3417 F DEBUG   :     from void com.android.tools.screensharing.Main.nativeMain(java.lang.String[])'
+04-03 22:57:47.921  3417  3417 F DEBUG   :     x0  0000000000000000  x1  0000000000000b15  x2  0000000000000006  x3  0000007fd6f5e490
+04-03 22:57:47.921  3417  3417 F DEBUG   :     x4  5151441f43445342  x5  5151441f43445342  x6  5151441f43445342  x7  7f7f7f7f7f7f7f7f
+04-03 22:57:47.921  3417  3417 F DEBUG   :     x8  00000000000000f0  x9  000000737d4dfde8  x10 0000000000000001  x11 000000737d55bbf0
+04-03 22:57:47.921  3417  3417 F DEBUG   :     x12 0000007fd6f5d1d0  x13 00000000000000d0  x14 0000007fd6f5d280  x15 0000001a8ac0d360
+04-03 22:57:47.921  3417  3417 F DEBUG   :     x16 000000737d5ca9f8  x17 000000737d5a4500  x18 0000007394510000  x19 0000000000000b15
+04-03 22:57:47.921  3417  3417 F DEBUG   :     x20 0000000000000b15  x21 00000000ffffffff  x22 0000000000000000  x23 00000000000000a0
+04-03 22:57:47.921  3417  3417 F DEBUG   :     x24 00000072e3064000  x25 0000007393e20000  x26 0000007fd6f5e690  x27 00000073823d14d0
+04-03 22:57:47.921  3417  3417 F DEBUG   :     x28 00000073823d1510  x29 0000007fd6f5e510
+04-03 22:57:47.921  3417  3417 F DEBUG   :     lr  000000737d54c238  sp  0000007fd6f5e470  pc  000000737d54c264  pst 0000000000001000
+04-03 22:57:47.921  3417  3417 F DEBUG   : 28 total frames
+04-03 22:57:47.921  3417  3417 F DEBUG   : backtrace:
+04-03 22:57:47.921  3417  3417 F DEBUG   :   NOTE: Function names and BuildId information is missing for some frames due
+04-03 22:57:47.921  3417  3417 F DEBUG   :   NOTE: to unreadable libraries. For unwinds of apps, only shared libraries
+04-03 22:57:47.921  3417  3417 F DEBUG   :   NOTE: found under the lib/ directory are readable.
+04-03 22:57:47.921  3417  3417 F DEBUG   :   NOTE: On this device, run setenforce 0 to make the libraries readable.
+04-03 22:57:47.921  3417  3417 F DEBUG   :   NOTE: Unreadable libraries:
+04-03 22:57:47.921  3417  3417 F DEBUG   :   NOTE:   /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #00 pc 0000000000094264  /apex/com.android.runtime/lib64/bionic/libc.so (abort+164) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #01 pc 00000000008fdfc0  /apex/com.android.art/lib64/libart.so (art::Runtime::Abort(char const*)+1004) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #02 pc 000000000001654c  /apex/com.android.art/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_0::__invoke(char const*)+80) (BuildId: 4d7605789d21176764345a0353194396)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #03 pc 0000000000015a4c  /apex/com.android.art/lib64/libbase.so (android::base::LogMessage::~LogMessage()+548) (BuildId: 4d7605789d21176764345a0353194396)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #04 pc 000000000030028c  /apex/com.android.art/lib64/libart.so (art::JavaVMExt::JniAbort(char const*, char const*)+1568) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #05 pc 00000000000e1cf8  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #06 pc 00000000000df0f4  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #07 pc 00000000000dd8ac  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #08 pc 00000000000e3b70  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #09 pc 00000000002c2100  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #10 pc 0000000000668468  /apex/com.android.art/lib64/libart.so (nterp_helper+152) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #11 pc 0000000000001a96  <anonymous:7393cd5000> (com.android.tools.screensharing.Main.main+70)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #12 pc 00000000002ab060  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #13 pc 00000000002a9d4c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+876) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #14 pc 000000000062d8cc  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+164) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #15 pc 00000000000e0ca8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #16 pc 00000000000e9800  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::callMain(android::String8 const&, _jclass*, android::Vector<android::String8> const&)+336) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #17 pc 0000000000002984  /system/bin/app_process64 (android::AppRuntime::onStarted()+68) (BuildId: 53ba560d35ce3f4b5c43b769be96b137)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #18 pc 0000000000f66ce8  /data/misc/apexdata/com.android.art/dalvik-cache/arm64/boot.oat (art_jni_trampoline+104)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #19 pc 0000000000668468  /apex/com.android.art/lib64/libart.so (nterp_helper+152) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #20 pc 000000000052e264  /system/framework/framework.jar (com.android.internal.os.RuntimeInit.main+48)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #21 pc 00000000002ab060  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #22 pc 00000000002a9d4c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+876) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #23 pc 000000000062d8cc  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+164) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #24 pc 00000000000e0ca8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #25 pc 00000000000ed454  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::start(char const*, android::Vector<android::String8> const&, bool)+1028) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #26 pc 000000000000258c  /system/bin/app_process64 (main+1324) (BuildId: 53ba560d35ce3f4b5c43b769be96b137)
+04-03 22:57:47.921  3417  3417 F DEBUG   :       #27 pc 000000000008c798  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+104) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 23:00:21.173  3443  3443 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 3443 (main), pid 3443 (main)
+04-03 23:00:21.800  6369  6369 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+04-03 23:00:21.800  6369  6369 F DEBUG   : Build fingerprint: 'POCO/duchamp_global/duchamp:14/UP1A.230905.011/V816.0.17.0.UNLMIXM:user/release-keys'
+04-03 23:00:21.800  6369  6369 F DEBUG   : Revision: '0'
+04-03 23:00:21.800  6369  6369 F DEBUG   : ABI: 'arm64'
+04-03 23:00:21.801  6369  6369 F DEBUG   : Timestamp: 2026-04-03 23:00:21.286827608+0200
+04-03 23:00:21.801  6369  6369 F DEBUG   : Process uptime: 152s
+04-03 23:00:21.801  6369  6369 F DEBUG   : Cmdline: app_process /data/local/tmp/.studio com.android.tools.screensharing.Main --socket=screen-sharing-agent-24082 --max_size=480,810 --flags=17
+04-03 23:00:21.801  6369  6369 F DEBUG   : pid: 3443, tid: 3443, name: main  >>> app_process <<<
+04-03 23:00:21.801  6369  6369 F DEBUG   : uid: 2000
+04-03 23:00:21.801  6369  6369 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+04-03 23:00:21.801  6369  6369 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+04-03 23:00:21.801  6369  6369 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+04-03 23:00:21.801  6369  6369 F DEBUG   : Abort message: 'JNI DETECTED ERROR IN APPLICATION: mid == null
+04-03 23:00:21.801  6369  6369 F DEBUG   :     in call to CallVoidMethodV
+04-03 23:00:21.801  6369  6369 F DEBUG   :     from void com.android.tools.screensharing.Main.nativeMain(java.lang.String[])'
+04-03 23:00:21.801  6369  6369 F DEBUG   :     x0  0000000000000000  x1  0000000000000d73  x2  0000000000000006  x3  0000007fc1f9de00
+04-03 23:00:21.801  6369  6369 F DEBUG   :     x4  5151441f43445342  x5  5151441f43445342  x6  5151441f43445342  x7  7f7f7f7f7f7f7f7f
+04-03 23:00:21.801  6369  6369 F DEBUG   :     x8  00000000000000f0  x9  00000073f66dade8  x10 0000000000000001  x11 00000073f6756bf0
+04-03 23:00:21.801  6369  6369 F DEBUG   :     x12 0000007fc1f9cb40  x13 00000000000000d0  x14 0000007fc1f9cbf0  x15 0000001b0207b707
+04-03 23:00:21.801  6369  6369 F DEBUG   :     x16 00000073f67c59f8  x17 00000073f679f500  x18 0000007426f62000  x19 0000000000000d73
+04-03 23:00:21.801  6369  6369 F DEBUG   :     x20 0000000000000d73  x21 00000000ffffffff  x22 0000000000000000  x23 00000000000000a0
+04-03 23:00:21.801  6369  6369 F DEBUG   :     x24 000000736deab000  x25 0000007426ccb000  x26 0000007fc1f9e000  x27 00000073fabbe4d0
+04-03 23:00:21.801  6369  6369 F DEBUG   :     x28 00000073fabbe510  x29 0000007fc1f9de80
+04-03 23:00:21.801  6369  6369 F DEBUG   :     lr  00000073f6747238  sp  0000007fc1f9dde0  pc  00000073f6747264  pst 0000000000001000
+04-03 23:00:21.801  6369  6369 F DEBUG   : 28 total frames
+04-03 23:00:21.801  6369  6369 F DEBUG   : backtrace:
+04-03 23:00:21.801  6369  6369 F DEBUG   :   NOTE: Function names and BuildId information is missing for some frames due
+04-03 23:00:21.801  6369  6369 F DEBUG   :   NOTE: to unreadable libraries. For unwinds of apps, only shared libraries
+04-03 23:00:21.801  6369  6369 F DEBUG   :   NOTE: found under the lib/ directory are readable.
+04-03 23:00:21.801  6369  6369 F DEBUG   :   NOTE: On this device, run setenforce 0 to make the libraries readable.
+04-03 23:00:21.801  6369  6369 F DEBUG   :   NOTE: Unreadable libraries:
+04-03 23:00:21.801  6369  6369 F DEBUG   :   NOTE:   /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #00 pc 0000000000094264  /apex/com.android.runtime/lib64/bionic/libc.so (abort+164) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #01 pc 00000000008fdfc0  /apex/com.android.art/lib64/libart.so (art::Runtime::Abort(char const*)+1004) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #02 pc 000000000001654c  /apex/com.android.art/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_0::__invoke(char const*)+80) (BuildId: 4d7605789d21176764345a0353194396)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #03 pc 0000000000015a4c  /apex/com.android.art/lib64/libbase.so (android::base::LogMessage::~LogMessage()+548) (BuildId: 4d7605789d21176764345a0353194396)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #04 pc 000000000030028c  /apex/com.android.art/lib64/libart.so (art::JavaVMExt::JniAbort(char const*, char const*)+1568) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #05 pc 00000000000e1cf8  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #06 pc 00000000000df0f4  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #07 pc 00000000000dd8ac  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #08 pc 00000000000e3b70  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #09 pc 00000000002c2100  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #10 pc 0000000000668468  /apex/com.android.art/lib64/libart.so (nterp_helper+152) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #11 pc 0000000000001a96  <anonymous:7426b80000> (com.android.tools.screensharing.Main.main+70)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #12 pc 00000000002ab060  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #13 pc 00000000002a9d4c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+876) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #14 pc 000000000062d8cc  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+164) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #15 pc 00000000000e0ca8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #16 pc 00000000000e9800  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::callMain(android::String8 const&, _jclass*, android::Vector<android::String8> const&)+336) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 23:00:21.801  6369  6369 F DEBUG   :       #17 pc 0000000000002984  /system/bin/app_process64 (android::AppRuntime::onStarted()+68) (BuildId: 53ba560d35ce3f4b5c43b769be96b137)
+04-03 23:00:21.802  6369  6369 F DEBUG   :       #18 pc 0000000000f66ce8  /data/misc/apexdata/com.android.art/dalvik-cache/arm64/boot.oat (art_jni_trampoline+104)
+04-03 23:00:21.802  6369  6369 F DEBUG   :       #19 pc 0000000000668468  /apex/com.android.art/lib64/libart.so (nterp_helper+152) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:00:21.802  6369  6369 F DEBUG   :       #20 pc 000000000052e264  /system/framework/framework.jar (com.android.internal.os.RuntimeInit.main+48)
+04-03 23:00:21.802  6369  6369 F DEBUG   :       #21 pc 00000000002ab060  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:00:21.802  6369  6369 F DEBUG   :       #22 pc 00000000002a9d4c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+876) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:00:21.802  6369  6369 F DEBUG   :       #23 pc 000000000062d8cc  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+164) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:00:21.802  6369  6369 F DEBUG   :       #24 pc 00000000000e0ca8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 23:00:21.802  6369  6369 F DEBUG   :       #25 pc 00000000000ed454  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::start(char const*, android::Vector<android::String8> const&, bool)+1028) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 23:00:21.802  6369  6369 F DEBUG   :       #26 pc 000000000000258c  /system/bin/app_process64 (main+1324) (BuildId: 53ba560d35ce3f4b5c43b769be96b137)
+04-03 23:00:21.802  6369  6369 F DEBUG   :       #27 pc 000000000008c798  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+104) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 23:14:07.184  6404  6404 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 6404 (main), pid 6404 (main)
+04-03 23:14:07.678 12531 12531 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+04-03 23:14:07.678 12531 12531 F DEBUG   : Build fingerprint: 'POCO/duchamp_global/duchamp:14/UP1A.230905.011/V816.0.17.0.UNLMIXM:user/release-keys'
+04-03 23:14:07.678 12531 12531 F DEBUG   : Revision: '0'
+04-03 23:14:07.678 12531 12531 F DEBUG   : ABI: 'arm64'
+04-03 23:14:07.679 12531 12531 F DEBUG   : Timestamp: 2026-04-03 23:14:07.263830196+0200
+04-03 23:14:07.679 12531 12531 F DEBUG   : Process uptime: 825s
+04-03 23:14:07.679 12531 12531 F DEBUG   : Cmdline: app_process /data/local/tmp/.studio com.android.tools.screensharing.Main --socket=screen-sharing-agent-37038 --max_size=480,810 --flags=17
+04-03 23:14:07.679 12531 12531 F DEBUG   : pid: 6404, tid: 6404, name: main  >>> app_process <<<
+04-03 23:14:07.679 12531 12531 F DEBUG   : uid: 2000
+04-03 23:14:07.679 12531 12531 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+04-03 23:14:07.679 12531 12531 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+04-03 23:14:07.679 12531 12531 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+04-03 23:14:07.679 12531 12531 F DEBUG   : Abort message: 'JNI DETECTED ERROR IN APPLICATION: mid == null
+04-03 23:14:07.679 12531 12531 F DEBUG   :     in call to CallVoidMethodV
+04-03 23:14:07.679 12531 12531 F DEBUG   :     from void com.android.tools.screensharing.Main.nativeMain(java.lang.String[])'
+04-03 23:14:07.679 12531 12531 F DEBUG   :     x0  0000000000000000  x1  0000000000001904  x2  0000000000000006  x3  0000007fdd7e3880
+04-03 23:14:07.679 12531 12531 F DEBUG   :     x4  5151441f43445342  x5  5151441f43445342  x6  5151441f43445342  x7  7f7f7f7f7f7f7f7f
+04-03 23:14:07.679 12531 12531 F DEBUG   :     x8  00000000000000f0  x9  0000006ff9094de8  x10 0000000000000001  x11 0000006ff9110bf0
+04-03 23:14:07.679 12531 12531 F DEBUG   :     x12 0000007fdd7e25c0  x13 00000000000000d0  x14 0000007fdd7e2670  x15 0000001d8212a41c
+04-03 23:14:07.679 12531 12531 F DEBUG   :     x16 0000006ff917f9f8  x17 0000006ff9159500  x18 0000007000c04000  x19 0000000000001904
+04-03 23:14:07.679 12531 12531 F DEBUG   :     x20 0000000000001904  x21 00000000ffffffff  x22 0000000000000000  x23 00000000000000a0
+04-03 23:14:07.679 12531 12531 F DEBUG   :     x24 0000006f4cbcb000  x25 00000070002ef000  x26 0000007fdd7e3a80  x27 0000006fe87884d0
+04-03 23:14:07.679 12531 12531 F DEBUG   :     x28 0000006fe8788510  x29 0000007fdd7e3900
+04-03 23:14:07.679 12531 12531 F DEBUG   :     lr  0000006ff9101238  sp  0000007fdd7e3860  pc  0000006ff9101264  pst 0000000000001000
+04-03 23:14:07.679 12531 12531 F DEBUG   : 28 total frames
+04-03 23:14:07.679 12531 12531 F DEBUG   : backtrace:
+04-03 23:14:07.679 12531 12531 F DEBUG   :   NOTE: Function names and BuildId information is missing for some frames due
+04-03 23:14:07.679 12531 12531 F DEBUG   :   NOTE: to unreadable libraries. For unwinds of apps, only shared libraries
+04-03 23:14:07.679 12531 12531 F DEBUG   :   NOTE: found under the lib/ directory are readable.
+04-03 23:14:07.679 12531 12531 F DEBUG   :   NOTE: On this device, run setenforce 0 to make the libraries readable.
+04-03 23:14:07.679 12531 12531 F DEBUG   :   NOTE: Unreadable libraries:
+04-03 23:14:07.679 12531 12531 F DEBUG   :   NOTE:   /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #00 pc 0000000000094264  /apex/com.android.runtime/lib64/bionic/libc.so (abort+164) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #01 pc 00000000008fdfc0  /apex/com.android.art/lib64/libart.so (art::Runtime::Abort(char const*)+1004) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #02 pc 000000000001654c  /apex/com.android.art/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_0::__invoke(char const*)+80) (BuildId: 4d7605789d21176764345a0353194396)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #03 pc 0000000000015a4c  /apex/com.android.art/lib64/libbase.so (android::base::LogMessage::~LogMessage()+548) (BuildId: 4d7605789d21176764345a0353194396)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #04 pc 000000000030028c  /apex/com.android.art/lib64/libart.so (art::JavaVMExt::JniAbort(char const*, char const*)+1568) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #05 pc 00000000000e1cf8  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #06 pc 00000000000df0f4  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #07 pc 00000000000dd8ac  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #08 pc 00000000000e3b70  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #09 pc 00000000002c2100  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #10 pc 0000000000668468  /apex/com.android.art/lib64/libart.so (nterp_helper+152) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #11 pc 0000000000001a96  <anonymous:70001a4000> (com.android.tools.screensharing.Main.main+70)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #12 pc 00000000002ab060  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #13 pc 00000000002a9d4c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+876) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #14 pc 000000000062d8cc  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+164) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #15 pc 00000000000e0ca8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #16 pc 00000000000e9800  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::callMain(android::String8 const&, _jclass*, android::Vector<android::String8> const&)+336) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #17 pc 0000000000002984  /system/bin/app_process64 (android::AppRuntime::onStarted()+68) (BuildId: 53ba560d35ce3f4b5c43b769be96b137)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #18 pc 0000000000f66ce8  /data/misc/apexdata/com.android.art/dalvik-cache/arm64/boot.oat (art_jni_trampoline+104)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #19 pc 0000000000668468  /apex/com.android.art/lib64/libart.so (nterp_helper+152) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #20 pc 000000000052e264  /system/framework/framework.jar (com.android.internal.os.RuntimeInit.main+48)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #21 pc 00000000002ab060  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #22 pc 00000000002a9d4c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+876) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #23 pc 000000000062d8cc  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+164) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #24 pc 00000000000e0ca8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #25 pc 00000000000ed454  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::start(char const*, android::Vector<android::String8> const&, bool)+1028) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #26 pc 000000000000258c  /system/bin/app_process64 (main+1324) (BuildId: 53ba560d35ce3f4b5c43b769be96b137)
+04-03 23:14:07.679 12531 12531 F DEBUG   :       #27 pc 000000000008c798  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+104) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: FATAL EXCEPTION: main
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: Process: com.cloudecode.locawake, PID: 23045
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: android.content.res.Resources$NotFoundException: Resource ID #0x7f0503e4
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:266)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.content.res.MiuiResourcesImpl.getValue(MiuiResourcesImpl.java:95)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.content.res.Resources.getColor(Resources.java:1116)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.content.Context.getColor(Context.java:943)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at com.cloudecode.locawake.ui.notifications.AlarmAdapter.updateCardColor(AlarmAdapter.java:237)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at com.cloudecode.locawake.ui.notifications.AlarmAdapter.onBindViewHolder(AlarmAdapter.java:83)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at com.cloudecode.locawake.ui.notifications.AlarmAdapter.onBindViewHolder(AlarmAdapter.java:32)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView$Adapter.onBindViewHolder(RecyclerView.java:7254)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView$Adapter.bindViewHolder(RecyclerView.java:7337)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView$Recycler.tryBindViewHolderByDeadline(RecyclerView.java:6194)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView$Recycler.tryGetViewHolderForPositionByDeadline(RecyclerView.java:6460)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView$Recycler.getViewForPosition(RecyclerView.java:6300)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView$Recycler.getViewForPosition(RecyclerView.java:6296)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.LinearLayoutManager$LayoutState.next(LinearLayoutManager.java:2330)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.LinearLayoutManager.layoutChunk(LinearLayoutManager.java:1631)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.LinearLayoutManager.fill(LinearLayoutManager.java:1591)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.LinearLayoutManager.onLayoutChildren(LinearLayoutManager.java:668)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView.dispatchLayoutStep2(RecyclerView.java:4309)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView.dispatchLayout(RecyclerView.java:4012)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView.onLayout(RecyclerView.java:4578)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.constraintlayout.widget.ConstraintLayout.onLayout(ConstraintLayout.java:1961)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.FrameLayout.layoutChildren(FrameLayout.java:332)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.FrameLayout.onLayout(FrameLayout.java:270)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at androidx.constraintlayout.widget.ConstraintLayout.onLayout(ConstraintLayout.java:1961)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.FrameLayout.layoutChildren(FrameLayout.java:332)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.FrameLayout.onLayout(FrameLayout.java:270)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.LinearLayout.setChildFrame(LinearLayout.java:1891)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.LinearLayout.layoutVertical(LinearLayout.java:1729)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.LinearLayout.onLayout(LinearLayout.java:1638)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.FrameLayout.layoutChildren(FrameLayout.java:332)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.FrameLayout.onLayout(FrameLayout.java:270)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.LinearLayout.setChildFrame(LinearLayout.java:1891)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.LinearLayout.layoutVertical(LinearLayout.java:1729)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.LinearLayout.onLayout(LinearLayout.java:1638)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.FrameLayout.layoutChildren(FrameLayout.java:332)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.widget.FrameLayout.onLayout(FrameLayout.java:270)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at com.android.internal.policy.DecorView.onLayout(DecorView.java:852)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewRootImpl.performLayout(ViewRootImpl.java:4863)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:4172)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2976)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:10422)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1671)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1680)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.Choreographer.doCallbacks(Choreographer.java:1191)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.Choreographer.doFrame(Choreographer.java:1063)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1650)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:958)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:222)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:314)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8658)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:565)
+04-03 23:41:11.673 23045 23045 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+04-03 23:41:13.132  1388 25369 I meow_lib: mtk-brm-commit-id:4fa79ee294c017e4ee5f59f7b8ca35b9b55ce735
+04-03 23:41:13.132  1388 25369 I meow_lib: mtk-brm-change-id:I362fbe5790b1ae283fce7eaa3602ffaf7662164f
+04-03 23:41:13.132  1388 25369 I meow_lib: mtk-brm-merge-id:none
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: FATAL EXCEPTION: main
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: Process: com.cloudecode.locawake, PID: 25661
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: android.content.res.Resources$NotFoundException: Resource ID #0x7f0503e4
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:266)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.content.res.MiuiResourcesImpl.getValue(MiuiResourcesImpl.java:95)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.content.res.Resources.getColor(Resources.java:1116)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.content.Context.getColor(Context.java:943)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at com.cloudecode.locawake.ui.notifications.AlarmAdapter.updateCardColor(AlarmAdapter.java:237)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at com.cloudecode.locawake.ui.notifications.AlarmAdapter.onBindViewHolder(AlarmAdapter.java:83)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at com.cloudecode.locawake.ui.notifications.AlarmAdapter.onBindViewHolder(AlarmAdapter.java:32)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView$Adapter.onBindViewHolder(RecyclerView.java:7254)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView$Adapter.bindViewHolder(RecyclerView.java:7337)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView$Recycler.tryBindViewHolderByDeadline(RecyclerView.java:6194)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView$Recycler.tryGetViewHolderForPositionByDeadline(RecyclerView.java:6460)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView$Recycler.getViewForPosition(RecyclerView.java:6300)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView$Recycler.getViewForPosition(RecyclerView.java:6296)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.LinearLayoutManager$LayoutState.next(LinearLayoutManager.java:2330)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.LinearLayoutManager.layoutChunk(LinearLayoutManager.java:1631)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.LinearLayoutManager.fill(LinearLayoutManager.java:1591)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.LinearLayoutManager.onLayoutChildren(LinearLayoutManager.java:668)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView.dispatchLayoutStep2(RecyclerView.java:4309)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView.dispatchLayout(RecyclerView.java:4012)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.recyclerview.widget.RecyclerView.onLayout(RecyclerView.java:4578)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.constraintlayout.widget.ConstraintLayout.onLayout(ConstraintLayout.java:1961)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.FrameLayout.layoutChildren(FrameLayout.java:332)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.FrameLayout.onLayout(FrameLayout.java:270)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at androidx.constraintlayout.widget.ConstraintLayout.onLayout(ConstraintLayout.java:1961)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.FrameLayout.layoutChildren(FrameLayout.java:332)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.FrameLayout.onLayout(FrameLayout.java:270)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.LinearLayout.setChildFrame(LinearLayout.java:1891)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.LinearLayout.layoutVertical(LinearLayout.java:1729)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.LinearLayout.onLayout(LinearLayout.java:1638)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.FrameLayout.layoutChildren(FrameLayout.java:332)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.FrameLayout.onLayout(FrameLayout.java:270)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.LinearLayout.setChildFrame(LinearLayout.java:1891)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.LinearLayout.layoutVertical(LinearLayout.java:1729)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.LinearLayout.onLayout(LinearLayout.java:1638)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.FrameLayout.layoutChildren(FrameLayout.java:332)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.widget.FrameLayout.onLayout(FrameLayout.java:270)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at com.android.internal.policy.DecorView.onLayout(DecorView.java:852)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.View.layout(View.java:25257)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewGroup.layout(ViewGroup.java:6546)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewRootImpl.performLayout(ViewRootImpl.java:4863)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:4172)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2976)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:10422)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1671)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1680)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.Choreographer.doCallbacks(Choreographer.java:1191)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.Choreographer.doFrame(Choreographer.java:1063)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1650)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:958)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:222)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:314)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8658)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:565)
+04-03 23:41:20.582 25661 25661 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+04-04 00:24:43.532 16051 16051 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 16051 (main), pid 16051 (main)
+04-04 00:24:44.883 13071 13071 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+04-04 00:24:44.883 13071 13071 F DEBUG   : Build fingerprint: 'POCO/duchamp_global/duchamp:14/UP1A.230905.011/V816.0.17.0.UNLMIXM:user/release-keys'
+04-04 00:24:44.883 13071 13071 F DEBUG   : Revision: '0'
+04-04 00:24:44.883 13071 13071 F DEBUG   : ABI: 'arm64'
+04-04 00:24:44.883 13071 13071 F DEBUG   : Timestamp: 2026-04-04 00:24:43.810202371+0200
+04-04 00:24:44.883 13071 13071 F DEBUG   : Process uptime: 3864s
+04-04 00:24:44.883 13071 13071 F DEBUG   : Cmdline: app_process /data/local/tmp/.studio com.android.tools.screensharing.Main --socket=screen-sharing-agent-22280 --flags=16
+04-04 00:24:44.883 13071 13071 F DEBUG   : pid: 16051, tid: 16051, name: main  >>> app_process <<<
+04-04 00:24:44.883 13071 13071 F DEBUG   : uid: 2000
+04-04 00:24:44.883 13071 13071 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+04-04 00:24:44.883 13071 13071 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+04-04 00:24:44.883 13071 13071 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+04-04 00:24:44.883 13071 13071 F DEBUG   : Abort message: 'JNI DETECTED ERROR IN APPLICATION: mid == null
+04-04 00:24:44.883 13071 13071 F DEBUG   :     in call to CallVoidMethodV
+04-04 00:24:44.883 13071 13071 F DEBUG   :     from void com.android.tools.screensharing.Main.nativeMain(java.lang.String[])'
+04-04 00:24:44.884 13071 13071 F DEBUG   :     x0  0000000000000000  x1  0000000000003eb3  x2  0000000000000006  x3  0000007ff428ff80
+04-04 00:24:44.884 13071 13071 F DEBUG   :     x4  5151441f43445342  x5  5151441f43445342  x6  5151441f43445342  x7  7f7f7f7f7f7f7f7f
+04-04 00:24:44.884 13071 13071 F DEBUG   :     x8  00000000000000f0  x9  000000753c6b2de8  x10 0000000000000001  x11 000000753c72ebf0
+04-04 00:24:44.884 13071 13071 F DEBUG   :     x12 0000007ff428ecc0  x13 00000000000000d0  x14 0000007ff428ed70  x15 0000002a54a6b5c0
+04-04 00:24:44.884 13071 13071 F DEBUG   :     x16 000000753c79d9f8  x17 000000753c777500  x18 0000007547048000  x19 0000000000003eb3
+04-04 00:24:44.884 13071 13071 F DEBUG   :     x20 0000000000003eb3  x21 00000000ffffffff  x22 0000000000000000  x23 00000000000000a0
+04-04 00:24:44.884 13071 13071 F DEBUG   :     x24 0000007498e13000  x25 0000007545f9a000  x26 0000007ff4290180  x27 0000007531fe74d0
+04-04 00:24:44.884 13071 13071 F DEBUG   :     x28 0000007531fe7510  x29 0000007ff4290000
+04-04 00:24:44.884 13071 13071 F DEBUG   :     lr  000000753c71f238  sp  0000007ff428ff60  pc  000000753c71f264  pst 0000000000001000
+04-04 00:24:44.884 13071 13071 F DEBUG   : 28 total frames
+04-04 00:24:44.884 13071 13071 F DEBUG   : backtrace:
+04-04 00:24:44.884 13071 13071 F DEBUG   :   NOTE: Function names and BuildId information is missing for some frames due
+04-04 00:24:44.884 13071 13071 F DEBUG   :   NOTE: to unreadable libraries. For unwinds of apps, only shared libraries
+04-04 00:24:44.884 13071 13071 F DEBUG   :   NOTE: found under the lib/ directory are readable.
+04-04 00:24:44.884 13071 13071 F DEBUG   :   NOTE: On this device, run setenforce 0 to make the libraries readable.
+04-04 00:24:44.884 13071 13071 F DEBUG   :   NOTE: Unreadable libraries:
+04-04 00:24:44.884 13071 13071 F DEBUG   :   NOTE:   /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #00 pc 0000000000094264  /apex/com.android.runtime/lib64/bionic/libc.so (abort+164) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #01 pc 00000000008fdfc0  /apex/com.android.art/lib64/libart.so (art::Runtime::Abort(char const*)+1004) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #02 pc 000000000001654c  /apex/com.android.art/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_0::__invoke(char const*)+80) (BuildId: 4d7605789d21176764345a0353194396)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #03 pc 0000000000015a4c  /apex/com.android.art/lib64/libbase.so (android::base::LogMessage::~LogMessage()+548) (BuildId: 4d7605789d21176764345a0353194396)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #04 pc 000000000030028c  /apex/com.android.art/lib64/libart.so (art::JavaVMExt::JniAbort(char const*, char const*)+1568) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #05 pc 00000000000e1cf8  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #06 pc 00000000000df0f4  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #07 pc 00000000000dd8ac  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #08 pc 00000000000e3b70  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #09 pc 00000000002c2100  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #10 pc 0000000000668468  /apex/com.android.art/lib64/libart.so (nterp_helper+152) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #11 pc 0000000000001a96  <anonymous:7545e4f000> (com.android.tools.screensharing.Main.main+70)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #12 pc 00000000002ab060  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #13 pc 00000000002a9d4c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+876) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 00:24:44.884 13071 13071 F DEBUG   :       #14 pc 000000000062d8cc  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+164) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #15 pc 00000000000e0ca8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #16 pc 00000000000e9800  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::callMain(android::String8 const&, _jclass*, android::Vector<android::String8> const&)+336) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #17 pc 0000000000002984  /system/bin/app_process64 (android::AppRuntime::onStarted()+68) (BuildId: 53ba560d35ce3f4b5c43b769be96b137)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #18 pc 0000000000f66ce8  /data/misc/apexdata/com.android.art/dalvik-cache/arm64/boot.oat (art_jni_trampoline+104)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #19 pc 0000000000668468  /apex/com.android.art/lib64/libart.so (nterp_helper+152) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #20 pc 000000000052e264  /system/framework/framework.jar (com.android.internal.os.RuntimeInit.main+48)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #21 pc 00000000002ab060  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #22 pc 00000000002a9d4c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+876) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #23 pc 000000000062d8cc  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+164) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #24 pc 00000000000e0ca8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #25 pc 00000000000ed454  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::start(char const*, android::Vector<android::String8> const&, bool)+1028) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #26 pc 000000000000258c  /system/bin/app_process64 (main+1324) (BuildId: 53ba560d35ce3f4b5c43b769be96b137)
+04-04 00:24:44.885 13071 13071 F DEBUG   :       #27 pc 000000000008c798  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+104) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-04 10:47:24.330 26166 26166 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 26166 (main), pid 26166 (main)
+04-04 10:47:24.927 27758 27758 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+04-04 10:47:24.927 27758 27758 F DEBUG   : Build fingerprint: 'POCO/duchamp_global/duchamp:14/UP1A.230905.011/V816.0.17.0.UNLMIXM:user/release-keys'
+04-04 10:47:24.927 27758 27758 F DEBUG   : Revision: '0'
+04-04 10:47:24.927 27758 27758 F DEBUG   : ABI: 'arm64'
+04-04 10:47:24.927 27758 27758 F DEBUG   : Timestamp: 2026-04-04 10:47:24.454718417+0200
+04-04 10:47:24.927 27758 27758 F DEBUG   : Process uptime: 322s
+04-04 10:47:24.927 27758 27758 F DEBUG   : Cmdline: app_process /data/local/tmp/.studio com.android.tools.screensharing.Main --socket=screen-sharing-agent-24866 --flags=16
+04-04 10:47:24.927 27758 27758 F DEBUG   : pid: 26166, tid: 26166, name: main  >>> app_process <<<
+04-04 10:47:24.927 27758 27758 F DEBUG   : uid: 2000
+04-04 10:47:24.927 27758 27758 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+04-04 10:47:24.927 27758 27758 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+04-04 10:47:24.927 27758 27758 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+04-04 10:47:24.927 27758 27758 F DEBUG   : Abort message: 'JNI DETECTED ERROR IN APPLICATION: mid == null
+04-04 10:47:24.927 27758 27758 F DEBUG   :     in call to CallVoidMethodV
+04-04 10:47:24.927 27758 27758 F DEBUG   :     from void com.android.tools.screensharing.Main.nativeMain(java.lang.String[])'
+04-04 10:47:24.927 27758 27758 F DEBUG   :     x0  0000000000000000  x1  0000000000006636  x2  0000000000000006  x3  0000007fe3a4a300
+04-04 10:47:24.927 27758 27758 F DEBUG   :     x4  5151441f43445342  x5  5151441f43445342  x6  5151441f43445342  x7  7f7f7f7f7f7f7f7f
+04-04 10:47:24.927 27758 27758 F DEBUG   :     x8  00000000000000f0  x9  000000708483ede8  x10 0000000000000001  x11 00000070848babf0
+04-04 10:47:24.927 27758 27758 F DEBUG   :     x12 0000007fe3a49040  x13 00000000000000d0  x14 0000007fe3a490f0  x15 0000009b6a0db167
+04-04 10:47:24.927 27758 27758 F DEBUG   :     x16 00000070849299f8  x17 0000007084903500  x18 00000070a6c72000  x19 0000000000006636
+04-04 10:47:24.927 27758 27758 F DEBUG   :     x20 0000000000006636  x21 00000000ffffffff  x22 0000000000000000  x23 00000000000000a0
+04-04 10:47:24.927 27758 27758 F DEBUG   :     x24 0000006fffa2f000  x25 00000070a5e6e000  x26 0000007fe3a4a500  x27 00000070929be4d0
+04-04 10:47:24.927 27758 27758 F DEBUG   :     x28 00000070929be510  x29 0000007fe3a4a380
+04-04 10:47:24.927 27758 27758 F DEBUG   :     lr  00000070848ab238  sp  0000007fe3a4a2e0  pc  00000070848ab264  pst 0000000000001000
+04-04 10:47:24.927 27758 27758 F DEBUG   : 28 total frames
+04-04 10:47:24.927 27758 27758 F DEBUG   : backtrace:
+04-04 10:47:24.927 27758 27758 F DEBUG   :   NOTE: Function names and BuildId information is missing for some frames due
+04-04 10:47:24.927 27758 27758 F DEBUG   :   NOTE: to unreadable libraries. For unwinds of apps, only shared libraries
+04-04 10:47:24.927 27758 27758 F DEBUG   :   NOTE: found under the lib/ directory are readable.
+04-04 10:47:24.927 27758 27758 F DEBUG   :   NOTE: On this device, run setenforce 0 to make the libraries readable.
+04-04 10:47:24.927 27758 27758 F DEBUG   :   NOTE: Unreadable libraries:
+04-04 10:47:24.927 27758 27758 F DEBUG   :   NOTE:   /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-04 10:47:24.927 27758 27758 F DEBUG   :       #00 pc 0000000000094264  /apex/com.android.runtime/lib64/bionic/libc.so (abort+164) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-04 10:47:24.927 27758 27758 F DEBUG   :       #01 pc 00000000008fdfc0  /apex/com.android.art/lib64/libart.so (art::Runtime::Abort(char const*)+1004) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #02 pc 000000000001654c  /apex/com.android.art/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_0::__invoke(char const*)+80) (BuildId: 4d7605789d21176764345a0353194396)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #03 pc 0000000000015a4c  /apex/com.android.art/lib64/libbase.so (android::base::LogMessage::~LogMessage()+548) (BuildId: 4d7605789d21176764345a0353194396)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #04 pc 000000000030028c  /apex/com.android.art/lib64/libart.so (art::JavaVMExt::JniAbort(char const*, char const*)+1568) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #05 pc 00000000000e1cf8  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #06 pc 00000000000df0f4  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #07 pc 00000000000dd8ac  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #08 pc 00000000000e3b70  /data/local/tmp/.studio/libscreen-sharing-agent.so (deleted)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #09 pc 00000000002c2100  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #10 pc 0000000000668468  /apex/com.android.art/lib64/libart.so (nterp_helper+152) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #11 pc 0000000000001a96  <anonymous:70a5d23000> (com.android.tools.screensharing.Main.main+70)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #12 pc 00000000002ab060  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #13 pc 00000000002a9d4c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+876) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #14 pc 000000000062d8cc  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+164) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #15 pc 00000000000e0ca8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #16 pc 00000000000e9800  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::callMain(android::String8 const&, _jclass*, android::Vector<android::String8> const&)+336) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #17 pc 0000000000002984  /system/bin/app_process64 (android::AppRuntime::onStarted()+68) (BuildId: 53ba560d35ce3f4b5c43b769be96b137)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #18 pc 0000000000f66ce8  /data/misc/apexdata/com.android.art/dalvik-cache/arm64/boot.oat (art_jni_trampoline+104)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #19 pc 0000000000668468  /apex/com.android.art/lib64/libart.so (nterp_helper+152) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #20 pc 000000000052e264  /system/framework/framework.jar (com.android.internal.os.RuntimeInit.main+48)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #21 pc 00000000002ab060  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #22 pc 00000000002a9d4c  /apex/com.android.art/lib64/libart.so (art::JValue art::InvokeWithVarArgs<_jmethodID*>(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, std::__va_list)+876) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #23 pc 000000000062d8cc  /apex/com.android.art/lib64/libart.so (art::JNI<false>::CallStaticVoidMethodV(_JNIEnv*, _jclass*, _jmethodID*, std::__va_list)+164) (BuildId: 7087b2f2160bfbf3335d54ba9779e325)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #24 pc 00000000000e0ca8  /system/lib64/libandroid_runtime.so (_JNIEnv::CallStaticVoidMethod(_jclass*, _jmethodID*, ...)+104) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #25 pc 00000000000ed454  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::start(char const*, android::Vector<android::String8> const&, bool)+1028) (BuildId: ab8994bd9d64300882370266014c9d67)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #26 pc 000000000000258c  /system/bin/app_process64 (main+1324) (BuildId: 53ba560d35ce3f4b5c43b769be96b137)
+04-04 10:47:24.928 27758 27758 F DEBUG   :       #27 pc 000000000008c798  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+104) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-04 11:52:47.664  3340 27818 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+04-04 11:52:47.665  3340 27818 F DEBUG   : Build fingerprint: 'POCO/duchamp_global/duchamp:14/UP1A.230905.011/V816.0.17.0.UNLMIXM:user/release-keys'
+04-04 11:52:47.665  3340 27818 F DEBUG   : Revision: '0'
+04-04 11:52:47.665  3340 27818 F DEBUG   : ABI: 'arm64'
+04-04 11:52:47.665  3340 27818 F DEBUG   : Timestamp: 2026-04-04 11:52:47.174420266+0200
+04-04 11:52:47.665  3340 27818 F DEBUG   : Process uptime: 49453s
+04-04 11:52:47.668  3340 27818 F DEBUG   : Cmdline: media.swcodec oid.media.swcodec/bin/mediaswcodec
+04-04 11:52:47.668  3340 27818 F DEBUG   : pid: 3340, tid: 27818, name: oid.vp8.encoder  >>> media.swcodec <<<
+04-04 11:52:47.668  3340 27818 F DEBUG   : uid: 1046
+04-04 11:52:47.668  3340 27818 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+04-04 11:52:47.668  3340 27818 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+04-04 11:52:47.668  3340 27818 F DEBUG   : signal 0 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+04-04 11:52:47.668  3340 27818 F DEBUG   : Abort message: 'ubsan: add-overflow by 0x00000079b946ff6c'
+04-04 11:52:47.668  3340 27818 F DEBUG   :     x0  0000000000000000  x1  0000000000006caa  x2  0000000000000006  x3  00000079b8c49f20
+04-04 11:52:47.668  3340 27818 F DEBUG   :     x4  362f2f2f2f2f2f77  x5  362f2f2f2f2f2f77  x6  362f2f2f2f2f2f77  x7  7f7f7f7f7f7f7f7f
+04-04 11:52:47.668  3340 27818 F DEBUG   :     x8  00000000000000f0  x9  0000007a56a94de8  x10 0000000000000001  x11 0000007a56b10bf0
+04-04 11:52:47.668  3340 27818 F DEBUG   :     x12 00000079b9401000  x13 00000079b8c49fdb  x14 b4000079b89e2a98  x15 000000000002e681
+04-04 11:52:47.668  3340 27818 F DEBUG   :     x16 0000007a56b7f9f8  x17 0000007a56b59500  x18 00000079a8d04000  x19 0000000000000d0c
+04-04 11:52:47.668  3340 27818 F DEBUG   :     x20 0000000000006caa  x21 00000000ffffffff  x22 b4000079b89e48b4  x23 b4000079b89ed740
+04-04 11:52:47.668  3340 27818 F DEBUG   :     x24 b4000079b89e519c  x25 0000000000000004  x26 b4000079b89c95a0  x27 b4000079b89e4350
+04-04 11:52:47.668  3340 27818 F DEBUG   :     x28 b4000079b89ec244  x29 00000079b8c49fa0
+04-04 11:52:47.668  3340 27818 F DEBUG   :     lr  0000007a56b01238  sp  00000079b8c49f00  pc  0000007a56b01264  pst 0000000000001000
+04-04 11:52:47.668  3340 27818 F DEBUG   : 16 total frames
+04-04 11:52:47.668  3340 27818 F DEBUG   : backtrace:
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #00 pc 0000000000094264  /apex/com.android.runtime/lib64/bionic/libc.so (abort+164) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #01 pc 000000000003c630  /apex/com.android.media.swcodec/lib64/libvpx.so (abort_with_message(char const*, unsigned long)+660) (BuildId: d682096136de837802036336c4d1b869)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #02 pc 000000000003c664  /apex/com.android.media.swcodec/lib64/libvpx.so (__ubsan_handle_add_overflow_minimal_abort+48) (BuildId: d682096136de837802036336c4d1b869)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #03 pc 000000000006ff68  /apex/com.android.media.swcodec/lib64/libvpx.so (vp8_get_compressed_data+7480) (BuildId: d682096136de837802036336c4d1b869)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #04 pc 0000000000083afc  /apex/com.android.media.swcodec/lib64/libvpx.so (vp8e_encode+1524) (BuildId: d682096136de837802036336c4d1b869)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #05 pc 0000000000138724  /apex/com.android.media.swcodec/lib64/libvpx.so (vpx_codec_encode+188) (BuildId: d682096136de837802036336c4d1b869)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #06 pc 000000000001eb04  /apex/com.android.media.swcodec/lib64/libcodec2_soft_vp8enc.so (android::C2SoftVpxEnc::process(std::__1::unique_ptr<C2Work, std::__1::default_delete<C2Work> > const&, std::__1::shared_ptr<C2BlockPool> const&)+3200) (BuildId: c1508492446fa159f1d94bc40ee4651e)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #07 pc 0000000000031ba8  /apex/com.android.media.swcodec/lib64/libcodec2_soft_common.so (android::SimpleC2Component::processQueue()+1876) (BuildId: e289b12c1b137c480022a3841f90b787)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #08 pc 00000000000311dc  /apex/com.android.media.swcodec/lib64/libcodec2_soft_common.so (android::SimpleC2Component::WorkHandler::onMessageReceived(android::sp<android::AMessage> const&)+708) (BuildId: e289b12c1b137c480022a3841f90b787)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #09 pc 000000000001c7b4  /apex/com.android.media.swcodec/lib64/libstagefright_foundation.so (android::AHandler::deliverMessage(android::sp<android::AMessage> const&)+184) (BuildId: 9ff441e98ac4467824eb31eb99ffcb6d)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #10 pc 00000000000237cc  /apex/com.android.media.swcodec/lib64/libstagefright_foundation.so (android::AMessage::deliver()+172) (BuildId: 9ff441e98ac4467824eb31eb99ffcb6d)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #11 pc 000000000001dd6c  /apex/com.android.media.swcodec/lib64/libstagefright_foundation.so (android::ALooper::loop()+716) (BuildId: 9ff441e98ac4467824eb31eb99ffcb6d)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #12 pc 0000000000019930  /apex/com.android.media.swcodec/lib64/libutils.so (android::Thread::_threadLoop(void*)+636) (BuildId: 1e369f278f39af3b8ada8ac908263300)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #13 pc 000000000001b69c  /apex/com.android.media.swcodec/lib64/libutils.so (libutil_thread_trampoline(void*) (.__uniq.226528677032898775202282855395389835431)+20) (BuildId: 1e369f278f39af3b8ada8ac908263300)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #14 pc 0000000000101d5c  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+204) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-04 11:52:47.668  3340 27818 F DEBUG   :       #15 pc 0000000000095bc0  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+64) (BuildId: 84a42637b3a421b801818f5793418fca)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: FATAL EXCEPTION: main
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: Process: com.cloudecode.locawake, PID: 5487
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{com.cloudecode.locawake/com.cloudecode.locawake.LoginActivity}: android.view.InflateException: Binary XML file line #7 in com.cloudecode.locawake:layout/activity_login: Binary XML file line #7 in com.cloudecode.locawake:layout/activity_login: Error inflating class android.widget.ScrollView
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4014)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4167)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:149)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:99)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2628)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:222)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:314)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8658)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:565)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: Caused by: android.view.InflateException: Binary XML file line #7 in com.cloudecode.locawake:layout/activity_login: Binary XML file line #7 in com.cloudecode.locawake:layout/activity_login: Error inflating class android.widget.ScrollView
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: Caused by: android.view.InflateException: Binary XML file line #7 in com.cloudecode.locawake:layout/activity_login: Error inflating class android.widget.ScrollView
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: Caused by: java.lang.reflect.InvocationTargetException
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.createView(LayoutInflater.java:879)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.createView(LayoutInflater.java:801)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at com.android.internal.policy.PhoneLayoutInflater.onCreateView(PhoneLayoutInflater.java:58)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.onCreateView(LayoutInflater.java:955)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.onCreateView(LayoutInflater.java:975)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:1031)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:986)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:680)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:545)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at com.cloudecode.locawake.databinding.ActivityLoginBinding.inflate(ActivityLoginBinding.java:75)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at com.cloudecode.locawake.databinding.ActivityLoginBinding.inflate(ActivityLoginBinding.java:69)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at com.cloudecode.locawake.LoginActivity.onCreate(LoginActivity.java:24)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8886)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8851)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1467)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3996)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4167)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:149)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:99)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2628)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:222)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:314)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8658)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:565)
+04-04 12:55:47.720  5487  5487 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: Caused by: android.content.res.Resources$NotFoundException: Drawable com.cloudecode.locawake:color/surface with resource ID #0x7f0503e1
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: Caused by: android.content.res.Resources$NotFoundException: Resource "com.cloudecode.locawake:color/surface" (7f0503e1) is not a Drawable (color or path): TypedValue{t=0x1/d=0x7f0503e1 a=-1 r=0x7f0503e1}
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:910)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:734)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.content.res.MiuiResourcesImpl.loadDrawable(MiuiResourcesImpl.java:322)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.content.res.Resources.loadDrawable(Resources.java:1047)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.content.res.TypedArray.getDrawableForDensity(TypedArray.java:1020)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.content.res.TypedArray.getDrawable(TypedArray.java:994)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.view.View.<init>(View.java:5821)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.view.ViewGroup.<init>(ViewGroup.java:719)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.widget.FrameLayout.<init>(FrameLayout.java:99)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.widget.ScrollView.<init>(ScrollView.java:228)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.widget.ScrollView.<init>(ScrollView.java:224)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.widget.ScrollView.<init>(ScrollView.java:220)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.createView(LayoutInflater.java:879)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.createView(LayoutInflater.java:801)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at com.android.internal.policy.PhoneLayoutInflater.onCreateView(PhoneLayoutInflater.java:58)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.onCreateView(LayoutInflater.java:955)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.onCreateView(LayoutInflater.java:975)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:1031)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:986)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:680)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:545)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at com.cloudecode.locawake.databinding.ActivityLoginBinding.inflate(ActivityLoginBinding.java:75)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at com.cloudecode.locawake.databinding.ActivityLoginBinding.inflate(ActivityLoginBinding.java:69)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at com.cloudecode.locawake.LoginActivity.onCreate(LoginActivity.java:24)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8886)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8851)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1467)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3996)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4167)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:149)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:99)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2628)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:222)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:314)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8658)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:565)
+04-04 12:55:47.723  5487  5487 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: FATAL EXCEPTION: main
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: Process: com.cloudecode.locawake, PID: 6778
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{com.cloudecode.locawake/com.cloudecode.locawake.LoginActivity}: android.view.InflateException: Binary XML file line #7 in com.cloudecode.locawake:layout/activity_login: Binary XML file line #7 in com.cloudecode.locawake:layout/activity_login: Error inflating class android.widget.ScrollView
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4014)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4167)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:149)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:99)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2628)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:222)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:314)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8658)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:565)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: Caused by: android.view.InflateException: Binary XML file line #7 in com.cloudecode.locawake:layout/activity_login: Binary XML file line #7 in com.cloudecode.locawake:layout/activity_login: Error inflating class android.widget.ScrollView
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: Caused by: android.view.InflateException: Binary XML file line #7 in com.cloudecode.locawake:layout/activity_login: Error inflating class android.widget.ScrollView
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: Caused by: java.lang.reflect.InvocationTargetException
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.createView(LayoutInflater.java:879)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.createView(LayoutInflater.java:801)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at com.android.internal.policy.PhoneLayoutInflater.onCreateView(PhoneLayoutInflater.java:58)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.onCreateView(LayoutInflater.java:955)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.onCreateView(LayoutInflater.java:975)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:1031)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:986)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:680)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:545)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at com.cloudecode.locawake.databinding.ActivityLoginBinding.inflate(ActivityLoginBinding.java:75)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at com.cloudecode.locawake.databinding.ActivityLoginBinding.inflate(ActivityLoginBinding.java:69)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at com.cloudecode.locawake.LoginActivity.onCreate(LoginActivity.java:24)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8886)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8851)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1467)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3996)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4167)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:149)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:99)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2628)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:222)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:314)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8658)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:565)
+04-04 12:55:59.243  6778  6778 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: Caused by: android.content.res.Resources$NotFoundException: Drawable com.cloudecode.locawake:color/surface with resource ID #0x7f0503e1
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: Caused by: android.content.res.Resources$NotFoundException: Resource "com.cloudecode.locawake:color/surface" (7f0503e1) is not a Drawable (color or path): TypedValue{t=0x1/d=0x7f0503e1 a=-1 r=0x7f0503e1}
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.content.res.ResourcesImpl.loadDrawableForCookie(ResourcesImpl.java:910)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.content.res.ResourcesImpl.loadDrawable(ResourcesImpl.java:734)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.content.res.MiuiResourcesImpl.loadDrawable(MiuiResourcesImpl.java:322)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.content.res.Resources.loadDrawable(Resources.java:1047)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.content.res.TypedArray.getDrawableForDensity(TypedArray.java:1020)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.content.res.TypedArray.getDrawable(TypedArray.java:994)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.view.View.<init>(View.java:5821)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.view.ViewGroup.<init>(ViewGroup.java:719)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.widget.FrameLayout.<init>(FrameLayout.java:99)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.widget.ScrollView.<init>(ScrollView.java:228)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.widget.ScrollView.<init>(ScrollView.java:224)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.widget.ScrollView.<init>(ScrollView.java:220)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.createView(LayoutInflater.java:879)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.createView(LayoutInflater.java:801)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at com.android.internal.policy.PhoneLayoutInflater.onCreateView(PhoneLayoutInflater.java:58)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.onCreateView(LayoutInflater.java:955)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.onCreateView(LayoutInflater.java:975)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:1031)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:986)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:680)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:545)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at com.cloudecode.locawake.databinding.ActivityLoginBinding.inflate(ActivityLoginBinding.java:75)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at com.cloudecode.locawake.databinding.ActivityLoginBinding.inflate(ActivityLoginBinding.java:69)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at com.cloudecode.locawake.LoginActivity.onCreate(LoginActivity.java:24)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8886)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8851)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1467)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3996)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4167)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:149)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:99)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2628)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:222)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:314)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8658)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:565)
+04-04 12:55:59.245  6778  6778 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: FATAL EXCEPTION: main
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: Process: com.cloudecode.locawake, PID: 8878
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{com.cloudecode.locawake/com.cloudecode.locawake.MainActivity}: android.view.InflateException: Binary XML file line #77 in com.cloudecode.locawake:layout/activity_main: Binary XML file line #83 in com.cloudecode.locawake:layout/fragment_map: Binary XML file line #83 in com.cloudecode.locawake:layout/fragment_map: Error inflating class <unknown>
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4014)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4167)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:149)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:99)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2628)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:222)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:314)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8658)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:565)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: Caused by: android.view.InflateException: Binary XML file line #77 in com.cloudecode.locawake:layout/activity_main: Binary XML file line #83 in com.cloudecode.locawake:layout/fragment_map: Binary XML file line #83 in com.cloudecode.locawake:layout/fragment_map: Error inflating class <unknown>
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: Caused by: android.view.InflateException: Binary XML file line #83 in com.cloudecode.locawake:layout/fragment_map: Binary XML file line #83 in com.cloudecode.locawake:layout/fragment_map: Error inflating class <unknown>
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: Caused by: android.view.InflateException: Binary XML file line #83 in com.cloudecode.locawake:layout/fragment_map: Error inflating class <unknown>
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: Caused by: java.lang.reflect.InvocationTargetException
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.createView(LayoutInflater.java:879)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:1035)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:986)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.rInflate(LayoutInflater.java:1165)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.rInflateChildren(LayoutInflater.java:1126)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:707)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:545)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at com.cloudecode.locawake.databinding.FragmentMapBinding.inflate(FragmentMapBinding.java:65)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at com.cloudecode.locawake.ui.map.MapFragment.onCreateView(MapFragment.java:45)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.Fragment.performCreateView(Fragment.java:3114)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.FragmentStateManager.createView(FragmentStateManager.java:557)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.FragmentStateManager.moveToExpectedState(FragmentStateManager.java:272)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.FragmentStore.moveToExpectedState(FragmentStore.java:114)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.FragmentManager.moveToState(FragmentManager.java:1455)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.FragmentManager.dispatchStateChange(FragmentManager.java:3034)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.FragmentManager.dispatchViewCreated(FragmentManager.java:2945)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.Fragment.performViewCreated(Fragment.java:3148)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.FragmentStateManager.ensureInflatedView(FragmentStateManager.java:410)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.FragmentStateManager.moveToExpectedState(FragmentStateManager.java:271)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.FragmentLayoutInflaterFactory.onCreateView(FragmentLayoutInflaterFactory.java:142)
+04-04 13:02:14.059  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.FragmentController.onCreateView(FragmentController.java:136)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.FragmentActivity.dispatchFragmentsOnCreateView(FragmentActivity.java:247)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at androidx.fragment.app.FragmentActivity.onCreateView(FragmentActivity.java:226)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.tryCreateView(LayoutInflater.java:1109)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:1022)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:986)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.rInflate(LayoutInflater.java:1165)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.rInflateChildren(LayoutInflater.java:1126)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:707)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:545)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at com.cloudecode.locawake.databinding.ActivityMainBinding.inflate(ActivityMainBinding.java:65)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at com.cloudecode.locawake.databinding.ActivityMainBinding.inflate(ActivityMainBinding.java:59)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at com.cloudecode.locawake.MainActivity.onCreate(MainActivity.java:49)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8886)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8851)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1467)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3996)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4167)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:149)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:99)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2628)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:222)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:314)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8658)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:565)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: Caused by: android.content.res.Resources$NotFoundException: Resource ID #0x7f0503eb
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:266)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.content.res.MiuiResourcesImpl.getValue(MiuiResourcesImpl.java:95)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at android.content.res.Resources.getValue(Resources.java:1485)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at androidx.core.content.res.ResourcesCompat.isColorInt(ResourcesCompat.java:311)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at androidx.core.content.res.ResourcesCompat.inflateColorStateList(ResourcesCompat.java:258)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at androidx.core.content.res.ResourcesCompat.getColorStateList(ResourcesCompat.java:238)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at androidx.core.content.ContextCompat.getColorStateList(ContextCompat.java:508)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at androidx.appcompat.content.res.AppCompatResources.getColorStateList(AppCompatResources.java:46)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at androidx.appcompat.widget.TintTypedArray.getColorStateList(TintTypedArray.java:178)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at androidx.appcompat.widget.AppCompatImageHelper.loadFromAttributes(AppCompatImageHelper.java:76)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at com.google.android.material.floatingactionbutton.FloatingActionButton.<init>(FloatingActionButton.java:262)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	at com.google.android.material.floatingactionbutton.FloatingActionButton.<init>(FloatingActionButton.java:207)
+04-04 13:02:14.061  8878  8878 E AndroidRuntime: 	... 51 more

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors (LocAwake Premium) -->
+    <color name="colorPrimary">#C30B4E</color>
+    <color name="colorPrimaryVariant">#C30B4E</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <color name="colorSecondary">#E07284</color>
+    <color name="colorSecondaryVariant">#313131</color>
+    <color name="colorOnSecondary">#FFF0F5</color>
+
+    <color name="colorError">#EF4444</color>
+
+    <!-- Semantics inside values/colors.xml (Light Mode Default) -->
+    <color name="colorBackground">#251218</color>
+    <color name="colorSurface">#251218</color>
+    <color name="colorOnBackground">#FFF0F5</color>
+    <color name="colorOnSurface">@color/colorSecondary</color>
+    <color name="colorTextInactive">#CDCDCD</color>
+    <color name="colorTextInactiveVariant">#B4B4B4</color>
+    <color name="colorTextSecondary">#F8F8FF</color>
+
+    <color name="colorTextActive">#FFFFFF</color>
+    <color name="colorTextActiveVariant">#FFF0F5</color>
+    <color name="colorIconActive">#FFF0FF</color>
+    <color name="colorTextActiveDate">#FBDCDF</color>
+    <color name="colorIconInactive">#4F4F4F</color>
+    <color name="colorTextInactiveDate">#858585</color>
+    <color name="colorInactiveEditDelete">#919191</color>
+    <color name="colorAlarmActionIconActive">#313131</color>
+    <color name="colorAlarmActionIconInactive">#B1B1B1</color>
+
+    <color name="colorActiveSwitch">@color/colorTextActiveDate</color>
+    <color name="colorInactiveSwitch">#5F5F5F</color>
+    <color name="cardActiveBorder">@color/colorPrimary</color>
+    <color name="cardInactiveBorder">#6F6F6F</color>
+    <color name="cardActiveBackground">#E07284</color>
+    <color name="cardInactiveBackground">#383838</color>
+
+
+    <color name="colorSettingsTitle">#FFFFFF</color>
+    <color name="colorRadialButtonActive">#E07284</color>
+
+    <color name="colorBackgroundModal">@color/cardInactiveBackground</color>
+
+    <color name="colorSwitchOn">@color/colorPrimary</color>
+    <color name="colorSwitchOff">@color/cardInactiveBackground</color>
+    <color name="colorThumbOn">@color/colorPrimary</color>
+    <color name="colorThumbOff">@color/cardInactiveBackground</color>
+    <color name="colorThumbConfig">#3D1E24</color>
+
+    <color name="confirmationColor">@color/colorSecondary</color>
+
+
+
+    <color name="header_icon_tint">#FFFFFF</color>
+    <color name="toolbar_icon_tint">#FFFFFF</color>
+    <color name="nav_icon_unselected">#313131</color>
+    <color name="nav_icon_selected">#F8F8FF</color>
+    <color name="nav_icon_tint">#F8F8FF</color>
+
+    <color name="colorProfileName">#F8F8FF</color>
+    <color name="colorProfileMail">#F8F8FF</color>
+
+    <color name="welcome_logo_tint">#FBDCDF</color>
+
+
+    <!-- Old Colors Compatibility Layer -->
+    <color name="primary">#C30B4E</color>
+    <color name="primary_dark">#C30B4E</color>
+    <color name="primary_light">#C30B4E</color>
+    <color name="secondary">#E4CBE0</color>
+    <color name="secondary_light">#F5E3F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="outline">#B4B4B4</color>
+
+    <color name="toolbar_background">#86294E</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

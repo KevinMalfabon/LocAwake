@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/sel_nav_profile"
+        android:title="@string/title_home"
+        android:textColor="@color/colorTextSecondary" />
+
+    <item
+        android:id="@+id/navigation_dashboard"
+        android:icon="@drawable/sel_nav_map"
+        android:title="@string/title_map"
+        android:textColor="@color/colorTextSecondary"/>
+
+    <item
+        android:id="@+id/navigation_notifications"
+        android:icon="@drawable/sel_nav_alarms"
+        android:title="@string/title_alarms"
+        android:textColor="@color/colorTextSecondary" />
+
+</menu>

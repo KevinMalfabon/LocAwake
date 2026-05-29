@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Color cuando el usuario hace clic (Activo) -->
+    <item android:color="@color/colorRadialButtonActive" android:state_focused="true" />
+
+    <!-- Color cuando está en reposo (Inactivo) -->
+    <item android:color="#858585" />
+</selector>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocAwake</string>
+    <string name="title_home">Profil</string>
+    <string name="title_map">Carte</string>
+    <string name="title_alarms">Alarmes</string>
+
+    <string name="action_settings">Paramètres</string>
+    <string name="action_about">À propos</string>
+    <string name="action_edit">Modifier</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="delete_alarm_title">Supprimer l\'alarme</string>
+    <string name="delete_alarm_message">Supprimer l\'alarme \"%1$s\" ? Cette action est irréversible.</string>
+    <string name="delete">Supprimer</string>
+    <string name="cancel">Annuler</string>
+    <string name="alarm_deleted">Alarme supprimée</string>
+
+    <string name="alarm_arrived_title">Nous sommes arrivés !</string>
+    <string name="alarm_arrived_generic">Vous pouvez constater que nous sommes dans la zone. Il est temps d\'arrêter l\'alarme.</string>
+    <string name="alarm_arrived_message">Vous êtes près de %1$s. Vous pouvez arrêter l\'alarme et descendre.</string>
+    <string name="alarm_dismiss">Arrêter l\'alarme</string>
+
+    <string name="login_subtitle">Des alarmes de localisation quand vous en avez le plus besoin</string>
+    <string name="email">E-mail</string>
+    <string name="password">Mot de passe</string>
+    <string name="login">Se connecter</string>
+    <string name="register">Créer un compte</string>
+    <string name="register_title">Créer un compte</string>
+    <string name="register_prompt">Pas de compte ? Créer un compte</string>
+    <string name="login_prompt">Déjà inscrit ? Se connecter</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="action_sign_out">Déconnexion</string>
+    <string name="login_error">Erreur de connexion</string>
+    <string name="register_error">Erreur de création de compte</string>
+    <string name="password_mismatch">Les mots de passe ne correspondent pas</string>
+
+    <string name="profile_email_label">E-mail :</string>
+    <string name="action_delete_account">Supprimer le compte</string>
+    <string name="dialog_sign_out_title">Déconnexion</string>
+    <string name="dialog_sign_out_message">Voulez-vous vraiment vous déconnecter ?</string>
+    <string name="dialog_delete_account_title">Supprimer le compte</string>
+    <string name="dialog_delete_account_message">Voulez-vous vraiment supprimer votre compte ? Cette action est irréversible.</string>
+    <string name="delete_account_error">Erreur lors de la suppression du compte</string>
+
+    <string name="profile_name_hint">Prénom</string>
+    <string name="profile_last_name_hint">Nom de famille</string>
+    <string name="action_save_changes">Enregistrer</string>
+    <string name="profile_updated">Profil mis à jour</string>
+    <string name="profile_update_error">Erreur lors de la sauvegarde du profil</string>
+
+    <string name="settings_theme_title">Thème de l\'application</string>
+    <string name="theme_system">Par défaut</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="settings_language_title">Langue de l\'application</string>
+    <string name="language_hint">Sélectionner la langue</string>
+    <string name="lang_es">Espagnol</string>
+    <string name="lang_en">Anglais</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_pt">Portugais</string>
+    <string name="lang_uk">Ukrainien</string>
+    <string name="lang_de">Allemand</string>
+
+    <string name="welcome_message">Bienvenue sur LocAwake</string>
+    <string name="change_photo">Changer la photo</string>
+    <string name="config_alarm_title">Configurer l\'alarme</string>
+    <string name="place_name">Nom du lieu</string>
+    <string name="alarm_radius">Rayon d\'avertissement (mètres)</string>
+    <string name="alarm_active">Active</string>
+    <string name="save_config">Enregistrer</string>
+    <string name="alarm_radius_format">Rayon : %1$d m</string>
+    <string name="alarm_created_format">Créé le %1$s</string>
+    <string name="search_place_hint">Rechercher un lieu</string>
+
+    <string name="support_email">kevinj05246@gmail.com</string>
+    <string name="action_help">Aide</string>
+    <string name="help_description_hint">Décrivez le problème rencontré...</string>
+    <string name="help_attach">Joindre des captures d\'écran</string>
+    <string name="help_send">Envoyer le rapport par e-mail</string>
+    <string name="help_sending">Envoi du rapport...</string>
+    <string name="help_success">Rapport envoyé avec succès.</string>
+    <string name="help_error">Une erreur s\'est produite lors de l\'envoi du rapport.</string>
+    <string name="action_edit_profile">Modifier le Profil</string>
+    <string name="toast_photo_updated">Photo mise à jour</string>
+    <string name="toast_photo_selected">Photo sélectionnée. Pensez à enregistrer.</string>
+</resources>

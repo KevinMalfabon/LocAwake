@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocAwake</string>
+    <string name="title_home">Perfil</string>
+    <string name="title_map">Mapa</string>
+    <string name="title_alarms">Alarmes</string>
+
+    <string name="action_settings">Configurações</string>
+    <string name="action_about">Sobre</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="delete_alarm_title">Excluir alarme</string>
+    <string name="delete_alarm_message">Excluir o alarme \"%1$s\"? Esta ação não pode ser desfeita.</string>
+    <string name="delete">Excluir</string>
+    <string name="cancel">Cancelar</string>
+    <string name="alarm_deleted">Alarme excluído</string>
+
+    <string name="alarm_arrived_title">Chegamos ao destino!</string>
+    <string name="alarm_arrived_generic">Você já pode ver que entramos no local configurado. É hora de parar o alarme.</string>
+    <string name="alarm_arrived_message">Você está perto de %1$s. Já pode desligar o alarme e descer.</string>
+    <string name="alarm_dismiss">Parar alarme</string>
+
+    <string name="login_subtitle">Alarmes de localização quando você mais precisa</string>
+    <string name="email">E-mail</string>
+    <string name="password">Senha</string>
+    <string name="login">Entrar</string>
+    <string name="register">Criar conta</string>
+    <string name="register_title">Criar conta</string>
+    <string name="register_prompt">Não tem conta? Criar conta</string>
+    <string name="login_prompt">Já tem conta? Entrar</string>
+    <string name="confirm_password">Confirmar senha</string>
+    <string name="action_sign_out">Sair</string>
+    <string name="login_error">Erro ao entrar</string>
+    <string name="register_error">Erro ao criar conta</string>
+    <string name="password_mismatch">As senhas não coincidem</string>
+
+    <string name="profile_email_label">E-mail:</string>
+    <string name="action_delete_account">Excluir conta</string>
+    <string name="dialog_sign_out_title">Sair</string>
+    <string name="dialog_sign_out_message">Tem certeza que deseja sair?</string>
+    <string name="dialog_delete_account_title">Excluir conta</string>
+    <string name="dialog_delete_account_message">Tem certeza de que deseja excluir sua conta? Esta ação é irreversível.</string>
+    <string name="delete_account_error">Erro ao excluir a conta</string>
+
+    <string name="profile_name_hint">Nome</string>
+    <string name="profile_last_name_hint">Sobrenome</string>
+    <string name="action_save_changes">Salvar Alterações</string>
+    <string name="profile_updated">Perfil atualizado</string>
+    <string name="profile_update_error">Erro ao salvar perfil</string>
+
+    <string name="settings_theme_title">Tema do aplicativo</string>
+    <string name="theme_system">Padrão do sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Escuro</string>
+    <string name="settings_language_title">Idioma do aplicativo</string>
+    <string name="language_hint">Selecionar idioma</string>
+    <string name="lang_es">Espanhol</string>
+    <string name="lang_en">Inglês</string>
+    <string name="lang_fr">Francês</string>
+    <string name="lang_pt">Português</string>
+    <string name="lang_uk">Ucraniano</string>
+    <string name="lang_de">Alemão</string>
+
+    <string name="welcome_message">Bem-vindo ao LocAwake</string>
+    <string name="change_photo">Mudar foto</string>
+    <string name="config_alarm_title">Configurar Alarme</string>
+    <string name="place_name">Nome do local</string>
+    <string name="alarm_radius">Raio de aviso (metros)</string>
+    <string name="alarm_active">Ativa</string>
+    <string name="save_config">Salvar Configuração</string>
+    <string name="alarm_radius_format">Raio: %1$dm</string>
+    <string name="alarm_created_format">Criado em %1$s</string>
+    <string name="search_place_hint">Buscar local</string>
+
+    <string name="support_email">kevinj05246@gmail.com</string>
+    <string name="action_help">Ajuda</string>
+    <string name="help_description_hint">Descreva o problema encontrado...</string>
+    <string name="help_attach">Anexar capturas de tela</string>
+    <string name="help_send">Enviar relatório por E-mail</string>
+    <string name="help_sending">Enviando relatório...</string>
+    <string name="help_success">Relatório enviado com sucesso.</string>
+    <string name="help_error">Ocorreu um erro ao enviar o relatório.</string>
+    <string name="action_edit_profile">Editar Perfil</string>
+    <string name="toast_photo_updated">Foto atualizada</string>
+    <string name="toast_photo_selected">Foto selecionada. Lembre-se de salvar.</string>
+</resources>

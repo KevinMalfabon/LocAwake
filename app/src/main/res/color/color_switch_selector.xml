@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Color cuando está encendido (Activo) -->
+    <item android:color="@color/colorPrimary" android:state_checked="true" />
+
+    <!-- Color cuando está apagado (Inactivo) -->
+    <item android:color="#B4B4B4" />
+</selector>

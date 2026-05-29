@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "887494060541",
+    "project_id": "locawake-16",
+    "storage_bucket": "locawake-16.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887494060541:android:67738c97e97562bfb15194",
+        "android_client_info": {
+          "package_name": "com.cloudecode.locawake"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwlALsfpW0hGwa9lFMOjEjZWF0F7EAjIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

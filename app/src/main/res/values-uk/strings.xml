@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocAwake</string>
+    <string name="title_home">Профіль</string>
+    <string name="title_map">Карта</string>
+    <string name="title_alarms">Будильники</string>
+
+    <string name="action_settings">Налаштування</string>
+    <string name="action_about">Про нас</string>
+    <string name="action_edit">Редагувати</string>
+    <string name="action_delete">Видалити</string>
+    <string name="delete_alarm_title">Видалити будильник</string>
+    <string name="delete_alarm_message">Видалити будильник \"%1$s\"? Цю дію неможливо скасувати.</string>
+    <string name="delete">Видалити</string>
+    <string name="cancel">Скасувати</string>
+    <string name="alarm_deleted">Будильник видалено</string>
+
+    <string name="alarm_arrived_title">Ми прибули!</string>
+    <string name="alarm_arrived_generic">Ми увійшли в налаштоване місце. Час зупинити будильник.</string>
+    <string name="alarm_arrived_message">Ви поблизу %1$s. Тепер ви можете зупинити будильник і безпечно вийти.</string>
+    <string name="alarm_dismiss">Зупинити будильник</string>
+
+    <string name="login_subtitle">Локаційні будильники, коли вони найбільше потрібні</string>
+    <string name="email">Електронна пошта</string>
+    <string name="password">Пароль</string>
+    <string name="login">Увійти</string>
+    <string name="register">Створити акаунт</string>
+    <string name="register_title">Створити акаунт</string>
+    <string name="register_prompt">Немає акаунту? Створити акаунт</string>
+    <string name="login_prompt">Вже є акаунт? Увійти</string>
+    <string name="confirm_password">Підтвердити пароль</string>
+    <string name="action_sign_out">Вийти</string>
+    <string name="login_error">Помилка входу</string>
+    <string name="register_error">Помилка реєстрації</string>
+    <string name="password_mismatch">Паролі не збігаються</string>
+
+    <string name="profile_email_label">Email:</string>
+    <string name="action_delete_account">Видалити акаунт</string>
+    <string name="dialog_sign_out_title">Вийти</string>
+    <string name="dialog_sign_out_message">Ви впевнені, що хочете вийти?</string>
+    <string name="dialog_delete_account_title">Видалити акаунт</string>
+    <string name="dialog_delete_account_message">Ви впевнені, що хочете видалити акаунт? Ця дія є незворотною.</string>
+    <string name="delete_account_error">Помилка видалення акаунту</string>
+
+    <string name="profile_name_hint">Ім\'я</string>
+    <string name="profile_last_name_hint">Прізвище</string>
+    <string name="action_save_changes">Зберегти</string>
+    <string name="profile_updated">Профіль оновлено</string>
+    <string name="profile_update_error">Помилка збереження профілю</string>
+
+    <string name="settings_theme_title">Тема додатку</string>
+    <string name="theme_system">За замовчуванням</string>
+    <string name="theme_light">Світла</string>
+    <string name="theme_dark">Темна</string>
+    <string name="settings_language_title">Мова додатку</string>
+    <string name="language_hint">Обрати мову</string>
+    <string name="lang_es">Іспанська</string>
+    <string name="lang_en">Англійська</string>
+    <string name="lang_fr">Французька</string>
+    <string name="lang_pt">Португальська</string>
+    <string name="lang_uk">Українська</string>
+    <string name="lang_de">Німецька</string>
+
+    <string name="welcome_message">Ласкаво просимо до LocAwake</string>
+    <string name="change_photo">Змінити фото</string>
+    <string name="config_alarm_title">Налаштувати будильник</string>
+    <string name="place_name">Назва місця</string>
+    <string name="alarm_radius">Радіус попередження (метри)</string>
+    <string name="alarm_active">Активно</string>
+    <string name="save_config">Зберегти налаштування</string>
+    <string name="alarm_radius_format">Радіус: %1$dм</string>
+    <string name="alarm_created_format">Створено %1$s</string>
+    <string name="search_place_hint">Пошук місця</string>
+
+    <string name="support_email">kevinj05246@gmail.com</string>
+    <string name="action_help">Допомога</string>
+    <string name="help_description_hint">Опишіть проблему...</string>
+    <string name="help_attach">Прикріпити скріншоти</string>
+    <string name="help_send">Надіслати звіт через Email</string>
+    <string name="help_sending">Надсилання звіту...</string>
+    <string name="help_success">Звіт успішно надіслано.</string>
+    <string name="help_error">Під час надсилання звіту сталася помилка.</string>
+    <string name="action_edit_profile">Редагувати профіль</string>
+    <string name="toast_photo_updated">Фото оновлено</string>
+    <string name="toast_photo_selected">Фото вибрано. Не забудьте зберегти.</string>
+</resources>
